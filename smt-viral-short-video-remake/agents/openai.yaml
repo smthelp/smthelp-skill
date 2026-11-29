@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMT 爆款短视频复刻 v2.0（Southern Machinery）"
+  short_description: "拆解爆款短视频结构，改编为 Southern Machinery SMT/THT 设备外贸营销短视频：剧本、角色与场景提示词、Seedance 提示词或实机素材出片。规格与实测成对、发布前须 Jason 审核。"
+  default_prompt: "用 SMT 爆款短视频复刻，拆解这条参考视频，改编成推 S3000 径向插件机的 30 秒英文竖屏 Shorts，先给剧本和提示词。"

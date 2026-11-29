@@ -22,6 +22,7 @@ Southern Machinery（南方机械）Agent Skills 集合 — SMT/THT 外贸营销
 | `smt-3d-product-media` | Hark agent | 产品 3D 图（STEP）→ ① 工作原理动画视频（CPU 渲染、品牌字幕条、步骤字幕、披露说明、实机片段插入、机身 logo、中英 AI 配音，EN/ZH MP4）② 产品介绍 PPT（SM 16:9 模板，内嵌视频与封面，经 smt-product-ppt-rebrand 构建）；单一 job.json（schema job@1）、统一 CLI `smt3dmedia.py`、manifest 追溯、smoke 测试、S7040P/S7040E 示例、飞达/PCB CAD 对齐（v1.7.0） |
 | `smt-logo-looks-stickers` | Muse agent | 公司 logo STEP → 品牌造型（展会主视觉、名片、邮件签名、社交头像 + LinkedIn 横幅、视频结尾卡、易拉宝）+ 6 张 GIF 动态贴纸（512×512 透明底）；单一 job.json（schema job@1）、统一 CLI `smtlogomedia.py`、PNG 原图输入、去小字过滤、版本与升级规则（v1.0.0） |
 | `smt-product-video` | Muse（小穆） | 产品落地页 → 4K 营销视频（英文配音 + 烧录英文字幕 + SRT）→ YouTube 发布：AI 片段与原图两种模式、缩略图、SEO 包、社媒文案；含 ffmpeg 管线脚本、ASS 字幕模板、校验清单与踩坑记录；S-MVF01 / S7000 / Radial Splicing Tape 三案验证（v1.0.0） |
+| `smt-viral-short-video-remake` | Hark agent | 爆款短视频（链接/文件/录屏）→ 拆解传播结构 → Southern Machinery SMT/THT 外贸营销短视频：证据台账、保留/转换/新创对照、中英剧本、角色三视图与场景提示词、Seedance/即梦分段提示词或实机素材 ffmpeg 出片；规格与实测成对、发布前 Jason 审核（v2.0.0，基于爆款短视频复刻 v1.3） |
 
 ### CLI App 技能（nanobot workspace）
 
