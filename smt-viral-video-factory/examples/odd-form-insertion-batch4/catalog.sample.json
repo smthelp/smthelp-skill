@@ -1,0 +1,367 @@
+[
+ {
+  "file": "m001.mp4",
+  "orig": "OddForm insertion 5 heads  2.mp4",
+  "drive_id": "1d8-HOA553UTQEXFjHWA9mFdmboRfTDP2",
+  "duration": 73.36,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "5-head odd-form inserter with CCD camera, grippers insert parts into white PCB on conveyor fixture, vertical 4K",
+  "tags": [
+   "overview",
+   "multi-head",
+   "5-head",
+   "insertion-head",
+   "gripper",
+   "ccd-vision",
+   "conveyor"
+  ],
+  "issues": "yellow safety sticker with Chinese text 当心压手 at bottom (physical label) 0.75-1.0 y; handheld shake",
+  "quality": 2,
+  "windows": [
+   {
+    "start": 12,
+    "end": 30,
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "note": "heads + board, sticker cropped"
+   },
+   {
+    "start": 40,
+    "end": 56,
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "note": "heads cycling, camera head visible"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m002.mp4",
+  "orig": "OddForm insertion 5 heads 1.mp4",
+  "drive_id": "1OWPVNtjFPHAzkY4ZhtdkZWof3swxcOeQ",
+  "duration": 22.27,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "5-head inserter overview, grippers above white PCB fixture, conveyor and clamp rails",
+  "tags": [
+   "overview",
+   "multi-head",
+   "5-head",
+   "insertion-head",
+   "gripper",
+   "conveyor"
+  ],
+  "issues": "none seen",
+  "quality": 3,
+  "windows": [
+   {
+    "start": 3,
+    "end": 12,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "wide overview"
+   },
+   {
+    "start": 13,
+    "end": 21,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "head inserting parts"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m003.mp4",
+  "orig": "OddForm insertion 5 heads.mp4",
+  "drive_id": "1BJ6aOiNmj43UIpFaJ9x3iwy3ytKpC0Lg",
+  "duration": 21.61,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "5-head inserter, grippers insert parts into white PCB, conveyor rails",
+  "tags": [
+   "overview",
+   "multi-head",
+   "5-head",
+   "insertion-head",
+   "gripper",
+   "conveyor"
+  ],
+  "issues": "safety sticker with Chinese text at bottom 0.75-1.0 y from ~4s",
+  "quality": 2,
+  "windows": [
+   {
+    "start": 4,
+    "end": 16,
+    "crop": [
+     0,
+     0,
+     1,
+     0.75
+    ],
+    "note": "heads inserting, sticker cropped"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m004.mp4",
+  "orig": "terminal Insertion Solution.mp4",
+  "drive_id": "1oSGiki3OEn-KioTyVF9_LTl5xMQMe0PY",
+  "duration": 61.71,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "gripper inserts white connectors into green PCB panel, close-up",
+  "tags": [
+   "insertion-head",
+   "gripper",
+   "connector",
+   "pcb-closeup"
+  ],
+  "issues": "none seen",
+  "quality": 3,
+  "windows": [
+   {
+    "start": 1,
+    "end": 12,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "close-up gripper insert"
+   },
+   {
+    "start": 30,
+    "end": 47,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "repeated inserts, panel filling"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m005.mp4",
+  "orig": "2 heads terminal Insertion.mp4",
+  "drive_id": "11o0li-JBdHck2eEmJThLoA99rm02jAvO",
+  "duration": 83.17,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "2-head inserter, grippers insert white terminals into green PCB panels, close-up",
+  "tags": [
+   "insertion-head",
+   "gripper",
+   "2-head",
+   "multi-head",
+   "connector",
+   "pcb-closeup",
+   "terminal-faston"
+  ],
+  "issues": "none seen",
+  "quality": 3,
+  "windows": [
+   {
+    "start": 1,
+    "end": 16,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "two heads over green panel"
+   },
+   {
+    "start": 42,
+    "end": 58,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "inserts"
+   },
+   {
+    "start": 64,
+    "end": 80,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "board moving on rails"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m006.mp4",
+  "orig": "5 插件头，散装供料，带弯脚clinching自动insertion.mp4",
+  "drive_id": "1kh5rmaHB2O5NI-vKRAj5GBhqvatQONFT",
+  "duration": 13.59,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "5-head inserter with bulk feeding and clinching, grippers over fixture board",
+  "tags": [
+   "overview",
+   "5-head",
+   "multi-head",
+   "insertion-head",
+   "gripper",
+   "bulk",
+   "conveyor"
+  ],
+  "issues": "dark reflection (possible person silhouette) on glass top 0-0.28 y; safety sticker Chinese text at bottom 0.8-1.0 y",
+  "quality": 2,
+  "windows": [
+   {
+    "start": 4,
+    "end": 12,
+    "crop": [
+     0,
+     0.3,
+     1,
+     0.8
+    ],
+    "note": "heads area only"
+   }
+  ],
+  "duplicates": []
+ },
+ {
+  "file": "m007.mp4",
+  "orig": "4头，插件散装 自动插件.mp4",
+  "drive_id": "1e7T_4RfSw9XMnMi8qBq9Fo4y2TauL1--",
+  "duration": 45.75,
+  "w": 3840,
+  "h": 2160,
+  "orientation": "landscape",
+  "desc": "4-head inserter with bulk feeding inserting white parts into large yellow PCB, 4K landscape",
+  "tags": [
+   "multi-head",
+   "4-head",
+   "insertion-head",
+   "gripper",
+   "bulk",
+   "pcb-closeup",
+   "conveyor"
+  ],
+  "issues": "none seen; motion blur when board moves (13s, 28s, 40s)",
+  "quality": 3,
+  "windows": [
+   {
+    "start": 0,
+    "end": 11,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "heads inserting white parts"
+   },
+   {
+    "start": 16,
+    "end": 26,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "insert cycle"
+   },
+   {
+    "start": 32,
+    "end": 38,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "board clamp and heads"
+   }
+  ],
+  "duplicates": [
+   {
+    "orig": "4头，插件散装 自动插件 (1).mp4",
+    "drive_id": "1h5aZS2bIlL1CmxQv8fMkB__BDPslf1TC"
+   }
+  ]
+ },
+ {
+  "file": "m008.mp4",
+  "orig": "连带​端子插件.mp4",
+  "drive_id": "1xMH2UnCMjzha7uv_ayQaX9gmvwVq5IVK",
+  "duration": 17.43,
+  "w": 2160,
+  "h": 3840,
+  "orientation": "vertical",
+  "desc": "reel terminal (continuous strip) insertion head inserts terminals into yellow PCB, close-up",
+  "tags": [
+   "insertion-head",
+   "reel-terminal",
+   "terminal-faston",
+   "pcb-closeup"
+  ],
+  "issues": "none seen",
+  "quality": 3,
+  "windows": [
+   {
+    "start": 0,
+    "end": 8,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "head inserting into board"
+   },
+   {
+    "start": 9,
+    "end": 17,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "board on rails"
+   }
+  ],
+  "duplicates": []
+ }
+]

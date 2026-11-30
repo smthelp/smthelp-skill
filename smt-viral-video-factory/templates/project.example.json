@@ -1,0 +1,24 @@
+{
+  "name": "odd-form-insertion-batch4",
+  "footage_dir": "/workspace/projects/<project>/videos/footage-machines/",
+  "catalog": "/workspace/projects/<project>/videos/machine-footage-catalog.json",
+  "exclude_files": ["m111.mp4"],
+  "exclude_issue_keywords": ["htwy", "宏拓"],
+  "exclude_orig_substrings": ["原视频"],
+  "min_quality": 2,
+  "fallback_tags": ["insertion-head", "multi-head", "overview"],
+  "avoid_plans": ["../batch3/plan.json"],
+  "seed": 21,
+  "languages": ["zh", "en"],
+  "voices": {"en": ["en-US-AndrewNeural", "+5%"], "zh": ["zh-CN-YunxiNeural", "+8%"]},
+  "pronunciations": {
+    "en": [["S7900-IV", "S seventy-nine hundred I V"], ["SMEMA", "S M E M A"], ["BOM", "B O M"], ["+86 136 0256 2576", "plus eight six, one three six, zero two five six, two five seven six"]],
+    "zh": [["BOM", "B O M"], ["CCD", "C C D"]]
+  },
+  "bgm": "/workspace/projects/<project>/assets/bgm-powering-ems-future-anthem.mp3",
+  "bgm_volume": 0.32,
+  "loudness": -14,
+  "brand": {"teal": "#00A3B4", "olive": "#90A93D", "gray": "#808080", "whatsapp": "+86 136 0256 2576", "web": "smthelp.com",
+            "footer": "Southern Machinery · Shenzhen, since 2011"},
+  "end_card": {"english_only": true, "seconds": 4.5}
+}

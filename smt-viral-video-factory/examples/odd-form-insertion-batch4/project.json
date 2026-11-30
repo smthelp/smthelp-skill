@@ -1,0 +1,281 @@
+{
+ "name": "odd-form-insertion-batch4",
+ "footage_dir": "/workspace/projects/4caed1dc-5855-4101-9c29-5e3e11380856/videos/footage-machines/",
+ "catalog": "/workspace/projects/4caed1dc-5855-4101-9c29-5e3e11380856/videos/machine-footage-catalog.json",
+ "exclude_files": [
+  "m111.mp4",
+  "m103.mp4",
+  "m104.mp4",
+  "m105.mp4",
+  "m140.mp4",
+  "m149.mp4"
+ ],
+ "exclude_issue_keywords": [
+  "htwy",
+  "宏拓"
+ ],
+ "exclude_orig_substrings": [
+  "原视频"
+ ],
+ "min_quality": 2,
+ "fallback_tags": [
+  "insertion-head",
+  "multi-head",
+  "overview"
+ ],
+ "avoid_plans": [
+  "/workspace/projects/4caed1dc-5855-4101-9c29-5e3e11380856/videos/batch3/plan.json"
+ ],
+ "seed": 21,
+ "languages": [
+  "zh",
+  "en"
+ ],
+ "voices": {
+  "en": [
+   "en-US-AndrewNeural",
+   "+5%"
+  ],
+  "zh": [
+   "zh-CN-YunxiNeural",
+   "+8%"
+  ]
+ },
+ "pronunciations": {
+  "en": [
+   [
+    "SM-2070",
+    "S M twenty seventy"
+   ],
+   [
+    "SM-2071",
+    "S M twenty seventy-one"
+   ],
+   [
+    "JUKI",
+    "Juki"
+   ],
+   [
+    "STEP",
+    "step"
+   ],
+   [
+    "CAD",
+    "cad"
+   ],
+   [
+    "EMS",
+    "E M S"
+   ],
+   [
+    "MES",
+    "M E S"
+   ],
+   [
+    "PEEK",
+    "peek"
+   ],
+   [
+    "NPI",
+    "N P I"
+   ],
+   [
+    "DIMM",
+    "dim"
+   ],
+   [
+    "ASM",
+    "A S M"
+   ],
+   [
+    "DIP",
+    "dip"
+   ],
+   [
+    "24/7",
+    "twenty-four seven"
+   ],
+   [
+    "2D",
+    "two D"
+   ],
+   [
+    "USB",
+    "U S B"
+   ],
+   [
+    "S-70DL",
+    "S seventy D L"
+   ],
+   [
+    "S-3010",
+    "S thirty ten"
+   ],
+   [
+    "S70xx",
+    "S seventy series"
+   ],
+   [
+    "Gerber",
+    "gerber"
+   ],
+   [
+    "S7900-VI-P",
+    "S seventy-nine hundred V I P"
+   ],
+   [
+    "S7900-IV-P",
+    "S seventy-nine hundred I V P"
+   ],
+   [
+    "S7900-VI",
+    "S seventy-nine hundred V I"
+   ],
+   [
+    "S7900-IV",
+    "S seventy-nine hundred I V"
+   ],
+   [
+    "S7900-II",
+    "S seventy-nine hundred two"
+   ],
+   [
+    "S7900",
+    "S seventy-nine hundred"
+   ],
+   [
+    "S7020T",
+    "S seventy twenty T"
+   ],
+   [
+    "S7020E",
+    "S seventy twenty E"
+   ],
+   [
+    "S7040E",
+    "S seventy forty E"
+   ],
+   [
+    "S7040P",
+    "S seventy forty P"
+   ],
+   [
+    "IPC-9704",
+    "I P C ninety-seven oh four"
+   ],
+   [
+    "SMEMA",
+    "S M E M A"
+   ],
+   [
+    "CPK",
+    "C P K"
+   ],
+   [
+    "CCD",
+    "C C D"
+   ],
+   [
+    "THT",
+    "T H T"
+   ],
+   [
+    "BOM",
+    "B O M"
+   ],
+   [
+    "7x24",
+    "twenty-four seven"
+   ],
+   [
+    " II,",
+    " two,"
+   ],
+   [
+    " IV,",
+    " four,"
+   ],
+   [
+    " IV-P,",
+    " four P,"
+   ],
+   [
+    " VI,",
+    " six,"
+   ],
+   [
+    " VI-P,",
+    " six P,"
+   ]
+  ],
+  "zh": [
+   [
+    "S70xx",
+    "S70系列"
+   ],
+   [
+    "S-70DL",
+    "S70DL"
+   ],
+   [
+    "BOM",
+    "B O M"
+   ],
+   [
+    "SMEMA",
+    "S M E M A"
+   ],
+   [
+    "CCD",
+    "C C D"
+   ],
+   [
+    "CPK",
+    "C P K"
+   ],
+   [
+    "THT",
+    "T H T"
+   ],
+   [
+    "CAD",
+    "C A D"
+   ],
+   [
+    "STEP",
+    "step"
+   ],
+   [
+    "MES",
+    "M E S"
+   ],
+   [
+    "PEEK",
+    "P E E K"
+   ],
+   [
+    "NPI",
+    "N P I"
+   ],
+   [
+    "ASM",
+    "A S M"
+   ]
+  ]
+ },
+ "bgm": "/workspace/projects/4caed1dc-5855-4101-9c29-5e3e11380856/assets/bgm-powering-ems-future-anthem.mp3",
+ "bgm_volume": 0.32,
+ "loudness": -14,
+ "brand": {
+  "teal": "#00A3B4",
+  "olive": "#90A93D",
+  "gray": "#808080",
+  "whatsapp": "+86 136 0256 2576",
+  "web": "smthelp.com",
+  "footer": "Southern Machinery · Shenzhen, since 2011"
+ },
+ "end_card": {
+  "english_only": true,
+  "seconds": 4.5
+ }
+}
