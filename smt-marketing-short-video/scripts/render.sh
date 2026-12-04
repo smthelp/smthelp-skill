@@ -11,6 +11,6 @@ mpt cli --video-script "$(cat "$SCRIPT")" --video-language "${LANG_CODE:-en-US}"
   --video-source local --video-materials "$M" --video-aspect "$ASPECT" \
   --video-concat-mode sequential --image-motion zoom --video-transition-mode fade-in \
   --video-clip-duration "${CLIP_SEC:-7}" --voice-name "$VOICE" --bgm-type none \
-  --subtitle-enabled --font-name BeVietnamPro-Bold.ttf --subtitle-position custom --custom-position 82 \
-  --font-size 58 --stroke-width 2 --subtitle-background-enabled --task-id "$TID"
+  --subtitle-enabled --font-name BeVietnamPro-Bold.ttf --subtitle-position custom --custom-position 80 \
+  --font-size 54 --stroke-width 2 --subtitle-background-enabled --task-id "$TID"
 ls -la "$MPT_HOME/storage/tasks/$TID/"*.mp4
