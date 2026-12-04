@@ -1,0 +1,87 @@
+/* Southern Machinery — A4 print-ready whitepaper stylesheet
+   Tokens must match config/defaults.json. Keep self-contained: no @import, no external fonts. */
+
+:root{
+  --sm-green:#90C641; --sm-teal:#0AA5A5;
+  --ink:#16232E; --ink-soft:#4A5B68; --line:#D9E3E8;
+  --paper:#FFFFFF; --wash:#F4F8F9;
+  --warn-bg:#FFF6E6; --warn-line:#E0A93B; --warn-ink:#7A5200;
+}
+*{box-sizing:border-box;}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+body{
+  margin:0;background:var(--wash);color:var(--ink);
+  font-family:"Segoe UI","Microsoft YaHei","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,Arial,sans-serif;
+  font-size:14px;line-height:1.75;
+}
+.sheet{
+  width:210mm;min-height:297mm;margin:24px auto;padding:20mm 18mm 18mm;
+  background:var(--paper);box-shadow:0 6px 28px rgba(10,60,70,.10);
+}
+.masthead{border-top:6px solid var(--sm-green);padding-top:18px;margin-bottom:26px;}
+.brandline{display:flex;align-items:center;gap:12px;color:var(--sm-teal);font-weight:700;
+  letter-spacing:.14em;font-size:11px;text-transform:uppercase;}
+.brandmark{width:14px;height:14px;background:var(--sm-green);border-radius:3px;
+  transform:rotate(45deg);display:inline-block;}
+.kicker{color:var(--ink-soft);font-size:12px;margin-top:8px;}
+.masthead h1{font-size:25px;line-height:1.35;margin:10px 0 0;color:var(--sm-teal);
+  font-weight:700;letter-spacing:-.01em;}
+.rule{height:3px;width:72px;background:var(--sm-green);margin:16px 0 0;}
+
+.chapter{page-break-before:always;break-before:page;}
+.chapter:first-of-type{page-break-before:auto;break-before:auto;}
+.chapter-banner{display:flex;align-items:center;gap:14px;margin:0 0 8px;
+  color:var(--sm-teal);font-size:12px;font-weight:700;letter-spacing:.1em;}
+.chapter-banner .pill{background:var(--sm-green);color:#fff;padding:3px 12px;border-radius:20px;
+  font-size:11px;letter-spacing:.06em;}
+.chapter h1.doc-title{font-size:20px;color:var(--ink);margin:0 0 6px;line-height:1.4;}
+.chapter > h1:not(.doc-title){display:none;}
+.chapter .lead{color:var(--ink-soft);font-size:12px;margin:0 0 14px;}
+
+.content > h1:first-of-type{display:none;}
+.content h2{font-size:18px;color:var(--sm-teal);margin:34px 0 12px;
+  padding:0 0 8px 12px;border-left:4px solid var(--sm-green);border-bottom:1px solid var(--line);
+  page-break-after:avoid;break-after:avoid;}
+.content h3{font-size:15px;margin:24px 0 8px;color:var(--ink);page-break-after:avoid;}
+.content h4{font-size:14px;margin:18px 0 6px;color:var(--ink-soft);}
+.content p{margin:8px 0;text-align:justify;}
+.content ul,.content ol{margin:8px 0 8px 22px;padding:0;}
+.content li{margin:4px 0;}
+.content strong{color:var(--ink);}
+.content code{background:var(--wash);padding:1px 5px;border-radius:3px;
+  font-family:Consolas,"SF Mono",Menlo,monospace;font-size:12.5px;color:#0B6E6E;}
+.content a{color:var(--sm-teal);word-break:break-all;}
+
+blockquote{margin:14px 0;padding:12px 16px;background:var(--warn-bg);
+  border-left:4px solid var(--warn-line);color:var(--warn-ink);
+  page-break-inside:avoid;break-inside:avoid;}
+blockquote p{margin:4px 0;text-align:left;}
+
+table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:12.5px;line-height:1.55;
+  page-break-inside:auto;break-inside:auto;}
+thead{display:table-header-group;}
+tr{page-break-inside:avoid;break-inside:avoid;}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left;}
+th{background:var(--sm-teal);color:#fff;font-weight:600;border-color:var(--sm-teal);}
+tbody tr:nth-child(even){background:var(--wash);}
+td code{font-size:11.5px;}
+
+hr{border:0;border-top:1px solid var(--line);margin:26px 0;}
+.footerbar{margin-top:34px;padding-top:12px;border-top:2px solid var(--sm-teal);
+  display:flex;justify-content:space-between;gap:16px;font-size:10.5px;color:var(--ink-soft);}
+.footerbar .cta{color:var(--ink);font-weight:600;}
+
+@page{size:A4;margin:14mm 12mm 16mm;}
+@media print{
+  body{background:#fff;font-size:11pt;}
+  .sheet{width:auto;min-height:0;margin:0;padding:0;box-shadow:none;}
+  .masthead{padding-top:10px;margin-bottom:18px;}
+  .masthead h1{font-size:20pt;}
+  .chapter h1.doc-title{font-size:15pt;}
+  .content h2{font-size:14pt;margin-top:22px;}
+  .content h3{font-size:12pt;}
+  table{font-size:9.3pt;}
+  th,td{padding:5px 7px;}
+  .footerbar{font-size:8.5pt;}
+  a{text-decoration:none;color:inherit;}
+}

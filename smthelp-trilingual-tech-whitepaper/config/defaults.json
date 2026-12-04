@@ -1,0 +1,53 @@
+{
+  "config_version": "1.0.0",
+  "skill_version": "1.0.0",
+  "languages": ["CN", "EN", "JP"],
+  "default_output_basename": "Design_Guideline",
+  "output": {
+    "markdown": true,
+    "html": true,
+    "combined_html": true,
+    "changelog": true
+  },
+  "brand": {
+    "primary_green": "#90C641",
+    "primary_teal": "#0AA5A5",
+    "ink": "#16232E",
+    "ink_soft": "#4A5B68",
+    "line": "#D9E3E8",
+    "paper": "#FFFFFF",
+    "wash": "#F4F8F9",
+    "warn_bg": "#FFF6E6",
+    "warn_line": "#E0A93B",
+    "warn_ink": "#7A5200"
+  },
+  "print": {
+    "page_size": "A4",
+    "margin": "14mm 12mm 16mm",
+    "repeat_table_header": true,
+    "avoid_row_break": true,
+    "force_break_before_chapter": true
+  },
+  "source_tags": {
+    "attachment_prefix": "A",
+    "skill_prefix": "S",
+    "ipc_prefix": "I",
+    "fact_prefix": "F",
+    "risk_prefix": "R"
+  },
+  "html": {
+    "external_requests": false,
+    "embed_css": true,
+    "font_stack": "Segoe UI, Microsoft YaHei, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, Arial, sans-serif"
+  },
+  "conventions": {
+    "banned_words_zh": ["高效", "智能", "卓越", "领先", "一流", "完美", "革命性", "颠覆", "赋能", "在当今时代", "随着", "综上所述"],
+    "banned_words_en": ["revolutionary", "best-in-class", "game-changing", "unparalleled", "cutting-edge"],
+    "banned_words_ja": ["革新的", "最高", "究極", "業界No.1"],
+    "tbc_markers": {
+      "CN": "待确认",
+      "EN": "to be confirmed",
+      "JP": "未確定"
+    }
+  }
+}

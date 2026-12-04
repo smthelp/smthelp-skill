@@ -1,0 +1,41 @@
+{
+  "config_version": "1.0.0",
+  "tags": {
+    "A": {
+      "name": "attachment",
+      "description": "Customer-provided attachment in the source directory",
+      "citation_weight": "primary_fact",
+      "note": "Resolve actual title from file content; never guess from filename."
+    },
+    "S": {
+      "name": "skill",
+      "description": "Local smthelp-skill repository skill",
+      "citation_weight": "strong_rule",
+      "examples": ["smthelp-brand-voice", "southern-machinery-customized-feeder-sales", "smt-tht-industry-whitepaper"]
+    },
+    "I": {
+      "name": "ipc",
+      "description": "IPC standard clause",
+      "citation_weight": "strong_if_quoted_in_attachment",
+      "note": "Clauses quoted verbatim in an attachment outrank public second-hand compilations."
+    }
+  },
+  "derived_tags": {
+    "F": {
+      "name": "ground_truth",
+      "description": "Indivisible fact decomposed for first-principles reasoning"
+    },
+    "R": {
+      "name": "risk_register_item",
+      "description": "Adversarial-review finding; must be closed before external commitment"
+    }
+  },
+  "competitor_policy": {
+    "tag_suffix": "competitor reference — not an SM commitment",
+    "rule": "Competitor specs may appear only as comparison input, never as Southern Machinery claims."
+  },
+  "unsupported_policy": {
+    "markers": ["待确认", "to be confirmed", "未確定"],
+    "rule": "No value may be inferred to fill a gap. Write the marker instead."
+  }
+}

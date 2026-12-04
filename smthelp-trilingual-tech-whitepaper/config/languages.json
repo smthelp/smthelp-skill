@@ -1,0 +1,41 @@
+{
+  "config_version": "1.0.0",
+  "language_order": ["CN", "EN", "JP"],
+  "languages": {
+    "CN": {
+      "label": "中文版",
+      "html_lang": "zh-CN",
+      "outline_template": "templates/guideline-outline.md",
+      "tbc_marker": "待确认",
+      "kicker": "技术白皮书",
+      "default": true
+    },
+    "EN": {
+      "label": "English Edition",
+      "html_lang": "en",
+      "outline_template": "templates/guideline-outline.md",
+      "tbc_marker": "to be confirmed",
+      "kicker": "Technical White Paper"
+    },
+    "JP": {
+      "label": "日本語版",
+      "html_lang": "ja",
+      "outline_template": "templates/guideline-outline.md",
+      "tbc_marker": "未確定",
+      "kicker": "技術ホワイトペーパー"
+    }
+  },
+  "parity_requirements": [
+    "source_tags_identical",
+    "risk_ids_identical",
+    "numbers_identical",
+    "section_count_identical"
+  ],
+  "adding_a_language": [
+    "Copy templates/guideline-outline.md to templates/guideline-outline.{CODE}.md",
+    "Add the CODE entry under languages with html_lang and tbc_marker",
+    "Add CODE to language_order",
+    "Bump config_version",
+    "Run scripts/verify_consistency.py"
+  ]
+}

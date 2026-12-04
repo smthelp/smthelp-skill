@@ -1,0 +1,54 @@
+{
+  "config_version": "1.0.0",
+  "profiles": {
+    "IPC-A-610E-2010": {
+      "title": "Acceptability of Electronic Assemblies",
+      "status": "quoted_verbatim_in_attachment",
+      "clauses": {
+        "1.3": "Document precedence: documented purchase requirements > master drawing > IPC-A-610",
+        "1.5.5": "Intrusive solder: paste applied by stencil or syringe for PTH components reflowed with SMT",
+        "1.5.9": "Pin-in-Paste = Intrusive Solder",
+        "7.3.1": "Horizontal mounting target: full body length in contact with board; standoff >= 1.5 mm",
+        "7.3.3": "Lead protrusion; Table 7-3",
+        "7.3.5": "Soldering of plated-through holes; Table 7-4 applies to hand/wave/intrusive",
+        "7.5.4.1": "Jumpers soldered into PTH or via acceptable for Class 1/2/3"
+      },
+      "tables": {
+        "7-3": {
+          "min": "Lead end visible in solder (all classes)",
+          "max": {"Class 1": "no short-circuit risk", "Class 2": "2.5 mm", "Class 3": "1.5 mm"},
+          "note_1": "Exception when lead shorter than board thickness and component flush to board",
+          "note_2": "Connectors, relays, conditioned leads, leads > 1.3 mm exempt from max"
+        },
+        "7-4": {
+          "note_1": "For intrusive soldering there may be no external solder fillet between lead and pad"
+        }
+      }
+    },
+    "IPC-2222/2221": {
+      "title": "Generic Standard on Printed Board Design / Sectional Standard for Rigid Printed Boards",
+      "status": "public_second_hand_compilation_verify_original",
+      "formulas": {
+        "minimum_hole": "max_lead_diameter + {0.25|0.20|0.15} mm for density level {A|B|C}",
+        "minimum_annular_ring": "0.05 mm",
+        "fabrication_allowance": "{0.60|0.50|0.40} mm for density level {A|B|C}",
+        "pad_diameter": "minimum_hole + 0.10 mm + fabrication_allowance"
+      }
+    },
+    "IPC-7525": {
+      "title": "Stencil Design Guidelines",
+      "status": "public_second_hand_compilation_verify_original",
+      "thresholds": {
+        "area_ratio_min": 0.66,
+        "aspect_ratio_min": 1.5,
+        "caveat": "Generic SMT release thresholds; do NOT substitute for PIP solder-volume compensation."
+      }
+    }
+  },
+  "add_profile": [
+    "Add a key under profiles with title, status, and clause/formula map",
+    "Set status to quoted_verbatim_in_attachment only when the text is actually present in an attachment",
+    "Bump config_version",
+    "Update references/source-hierarchy.md if a new citation class is introduced"
+  ]
+}
