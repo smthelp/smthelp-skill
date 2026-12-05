@@ -1,0 +1,26 @@
+diff --git a/acestep/core/generation/handler/init_service_loader_components.py b/acestep/core/generation/handler/init_service_loader_components.py
+index 8d8b19d..df27c3e 100644
+--- a/acestep/core/generation/handler/init_service_loader_components.py
++++ b/acestep/core/generation/handler/init_service_loader_components.py
+@@ -92,7 +92,7 @@ class InitServiceLoaderComponentsMixin:
+             raise FileNotFoundError(f"Text encoder not found at {text_encoder_path}")
+ 
+         self.text_tokenizer = AutoTokenizer.from_pretrained(text_encoder_path)
+-        self.text_encoder = AutoModel.from_pretrained(text_encoder_path)
++        self.text_encoder = AutoModel.from_pretrained(text_encoder_path, dtype=self.dtype)  # Hark patch: avoid fp32 peak
+         if not self.offload_to_cpu:
+             self.text_encoder = self.text_encoder.to(device).to(self.dtype)
+         else:
+diff --git a/acestep/core/generation/handler/init_service_orchestrator.py b/acestep/core/generation/handler/init_service_orchestrator.py
+index 4b03224..2ace322 100644
+--- a/acestep/core/generation/handler/init_service_orchestrator.py
++++ b/acestep/core/generation/handler/init_service_orchestrator.py
+@@ -99,6 +99,8 @@ class InitServiceOrchestratorMixin:
+                     )
+             else:
+                 self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32
++                if resolved_device == "cpu" and os.environ.get("ACESTEP_CPU_DTYPE", "").lower() in ("bf16", "bfloat16"):
++                    self.dtype = torch.bfloat16  # Hark patch: low-RAM CPU hosts
+             self.quantization = normalized_quantization
+             try:
+                 self._validate_quantization_setup(
