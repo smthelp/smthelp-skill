@@ -79,11 +79,10 @@ def transcribe(audio, whisper_python):
 import sys, json
 from faster_whisper import WhisperModel
 m = WhisperModel("base.en", device="cpu", compute_type="int8")
-segs, _ = m.transcribe(sys.argv[1], language="en", word_timestamps=True, vad_filter=False, beam_size=1)
+segs, _ = m.transcribe(sys.argv[1], language="en", vad_filter=False, beam_size=1)
 words = []
 for s in segs:
-    for w in (s.words or []):
-        words.append([w.start, w.end, w.word.strip()])
+    words.append([s.start, s.end, s.text.strip()])
 print(json.dumps(words))
 '''
     try:
@@ -97,40 +96,22 @@ def norm(t):
     return re.sub(r"[^a-z0-9 ]", "", t.lower())
 
 
-def align(lines, words, total):
-    """Greedy monotonic alignment of lyric lines to whisper words. Returns [(start, end, line)]."""
+def align(lines, segs, total):
+    """Map each sung whisper segment to the closest lyric line (shows what is actually sung, spelled as written)."""
     res = []
-    if len(words) >= max(6, len(lines)):
-        wn = [norm(w[2]) for w in words]
-        i = 0
+    for st, en, txt in segs:
+        best, bl = 0.0, None
         for ln in lines:
-            target = norm(ln).split()
-            n = max(1, len(target))
-            best, bi = 0.0, None
-            for j in range(i, min(len(words), i + 80)):
-                cand = " ".join(wn[j:j + n])
-                sc = difflib.SequenceMatcher(None, " ".join(target), cand).ratio()
-                if sc > best:
-                    best, bi = sc, j
-            if bi is not None and best >= 0.45:
-                st = words[bi][0]; en = words[min(len(words) - 1, bi + n - 1)][1]
-                res.append([st, en, ln]); i = bi + n
-            else:
-                res.append([None, None, ln])
-        known = [r for r in res if r[0] is not None]
-        if len(known) >= len(lines) * 0.5:
-            # interpolate missing lines between known neighbours
-            for k, r in enumerate(res):
-                if r[0] is None:
-                    prev = next((res[q][1] for q in range(k - 1, -1, -1) if res[q][0] is not None), 2.0)
-                    nxt = next((res[q][0] for q in range(k + 1, len(res)) if res[q][0] is not None), total - 2)
-                    r[0], r[1] = prev + 0.2, max(prev + 1.5, min(nxt - 0.2, prev + 4))
-            for k in range(len(res)):
-                nxt = res[k + 1][0] if k + 1 < len(res) else total
-                res[k][1] = max(res[k][1] + 0.6, res[k][0] + 1.5)
-                res[k][1] = min(res[k][1], nxt - 0.05) if nxt > res[k][0] + 0.5 else res[k][1]
-            return [tuple(r) for r in res], "whisper"
-    # fallback: spread evenly over 8%..95% of the track
+            sc = difflib.SequenceMatcher(None, norm(ln), norm(txt)).ratio()
+            if sc > best:
+                best, bl = sc, ln
+        if bl and best >= 0.45:
+            res.append([st, en, bl])
+    res = [[max(st, 5.6), en, ln] for st, en, ln in res if en > 6.4]  # keep clear of the title card
+    if len(res) >= 3:
+        for k in range(len(res) - 1):
+            res[k][1] = min(res[k][1], res[k + 1][0] - 0.05)
+        return [tuple(r) for r in res], "whisper"
     a, b = total * 0.08, total * 0.95
     step = (b - a) / max(1, len(lines))
     return [(a + k * step, a + (k + 1) * step - 0.1, ln) for k, ln in enumerate(lines)], "even"
@@ -174,10 +155,10 @@ def main():
     ap.add_argument("--whisper-python", default="/workspace/tools/mpt/.venv/bin/python")
     ap.add_argument("--out", required=True); ap.add_argument("--work")
     a = ap.parse_args()
-    work = a.work or tempfile.mkdtemp(prefix="mv_")
+    work = os.path.abspath(a.work or tempfile.mkdtemp(prefix="mv_"))
     os.makedirs(work, exist_ok=True)
     total = dur(a.audio)
-    imgs = list(a.images)
+    imgs = [os.path.abspath(x) for x in a.images]
     if a.page_url:
         imgs += fetch_images(a.page_url, os.path.join(work, "img"))
     if not imgs:

@@ -248,3 +248,12 @@ Five S looking like success
 BGM = dict(slug="SJF1001-PIP-Video-BGM", style="Corporate Pop Rock (instrumental bed)",
   caption="corporate pop rock instrumental background music, clean electric guitar arpeggios, soft driving drums, warm bass, light synth pad, optimistic, unobtrusive, no vocals, 112 bpm",
   bpm=112, key="E Major")
+IMG = {1: (["jumper wire", "pin in paste", "SJF1001"], "jumper|pip|pin-in-paste|sjf"),
+       2: (["S3010A", "radial insertion"], "s3010|radial"),
+       3: (["S7900", "odd form insertion"], "s7900|odd"),
+       4: (["SIS7200A", "reel storage"], "reel|sis7200"),
+       5: (["S4000", "axial insertion"], "s4000|axial"),
+       6: (["x-ray counter", "XC-3100"], "x-ray|xc-?3100|xc1000"),
+       7: (["custom nozzle", "gripper"], "nozzle|gripper"),
+       8: (["S-680A", "scrap tape"], "680|scrap")}
+TITLE = {1: "One Pass", 2: "Feel the Line Move", 3: "Rise", 4: "Light It Up", 5: "Roll On", 6: "Neon Count", 7: "Shape the Tip", 8: "Cut It Clean"}
