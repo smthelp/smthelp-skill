@@ -1,72 +1,80 @@
+"""8 English blog articles (6 paragraphs each, six-step order) for the SM-500 / SM-506 jumper wire forming machine page.
+Facts only from facts.md / models.py / the EN copy pack. No prices, delivery times, warranty or saving percentages."""
 import json, sys
+import os as _os, sys as _sys
+EXAMPLE_FROM = "jumper-forming-machine kit (SM-500 / SM-506), 2026-12-09"  # set to "" once every string below is rewritten for THIS product
+if EXAMPLE_FROM and not _os.environ.get("SM_ALLOW_EXAMPLE"):
+    _sys.exit(f"STOP: {_os.path.basename(__file__)} still holds the example content from the {EXAMPLE_FROM}. "
+              "Rewrite it from facts.md / models.py / the approved copy pack, then set EXAMPLE_FROM = \"\".")
+
 CT = "Send it to info@smthelp.com or WhatsApp +86 136 0256 2576, or use the form on this page."
 B = [
 [
-"A buyer orders 'wiping paper 410 x 300' for a printer that has always run 300 mm rolls, and the delivery does not fit the roll holder.",
-"Wiping roll sizes are written as three numbers, and they are easy to read the wrong way. The first number is the core (tube) length, the second the paper width, the third the roll length. Read the first number as the paper width, or the second as the roll diameter, and the order looks right on paper and wrong at the printer.",
-"Use one convention everywhere: core length x paper width x roll length. The core length is set by the printer - 410 mm for GKG and Desen, 530 mm for DEK, 455 mm for MPM, 350 mm for the Panasonic paper-tube roll. The paper width is set by the stencil area you need to clean. The roll length is usually 10 m, and a 10 m roll is only about 50 mm across.",
-"Southern Machinery lists every roll in that order and codes it the same way: SM-WP-410-300-10-X is a 410 mm core, 300 mm paper, 10 m roll with a cross-slot core. The size selector on this page goes from printer brand to core length, paper widths and core opening.",
-"Write the full size on the label of each printer's spare-roll shelf and on the purchase record. When the next order is placed, it is copied, not re-measured.",
-"Send us the printer model and the three numbers from your current roll - or a photo of it next to a ruler. " + CT
+"A board on a through-hole line needs twelve wire jumpers in three different spans, and the kit for the next work order is short of one of them.",
+"Jumpers look like the simplest part on the board, yet they arrive by one of three routes: bought in pre-formed, cut and bent by hand, or made on a machine. Bought-in jumpers mean one more part number per span and a wait for every new size. Hand forming is slow, the leg lengths spread, and somebody still has to count the batch.",
+"The cheapest jumper is the one you form yourself, from coil, at the moment you need it, in exactly the span on the drawing.",
+"The Southern Machinery SM-500 does that: load a coil of 0.5-0.8 mm tinned copper wire, set the span between 5 and 30 mm, press start, and the machine feeds, cuts, forms and unloads finished U-shaped jumpers on its own, at up to 7,200 pcs/h (catalogue figure).",
+"List every jumper size on your current boards and note where each one comes from today. The list shows which jumpers you could stop buying.",
+"Send us that list or your jumper drawing. " + CT
 ],
 [
-"A new roll has the right length and width, slides onto the shaft, and the paper does not advance during the wipe.",
-"The core end is the part that engages the printer's drive, and printers use different ones. GKG rolls have a cross slot at both ends, MPM cores have 12 inner grooves, DEK cores a straight slot, Panasonic, Yamaha and Hitachi use paper tubes of 38, 25.5 and 30 mm. A roll with the wrong core end either does not mount or slips on the shaft.",
-"Check the opening before the size. Look at the end of the old core and name it: cross slot, straight slot, 12 grooves, paper tube or plain tube. Note the inner diameter too - 20 mm for GKG and DEK, 19.5 mm for MPM, 8 mm for MINAMI. Where your printer's rolls have been sold with more than one opening, as for Desen and DEK, a photo settles it.",
-"Southern Machinery supplies rolls with cross slot, straight slot, 12-groove and paper-tube cores, and the code shows the opening: X, S, G or P. If the printer is not in our size table, we match the core from your photo and measurements.",
-"Keep one photo of each printer's core end with the spare-roll record. It answers the question for every later order.",
-"Send a photo of your old core end with the printer model and roll size. " + CT
+"Look into the scrap bin beside a wire-cutting machine and you often find a small pile of short wire ends.",
+"Many cutting methods leave a piece of wire between two parts. Each piece is small, but it is cut from every jumper, all day, from every coil. You pay for that wire and then pay to throw it away.",
+"Scrap-free means that each jumper is cut straight from the coil with no offcut between parts. The end of one jumper is the start of the next.",
+"The SM-500 is built that way. Southern Machinery's catalogue gives its wire utilisation as up to 100% - an SM catalogue figure, which in practice depends on the setup and the coil.",
+"When you compare jumper machines, ask one question first: does it leave an offcut between parts, and how long is it?",
+"Tell us your wire diameter and jumper span and we explain how the SM-500 cuts it. " + CT
 ],
 [
-"The right roll arrives, the operator mounts it, and the paper comes off the wrong side of the roll.",
-"Roll direction - whether the paper leaves the roll over the top or from underneath when the roll sits in the printer - is rarely written down. Size lists do not show it either, yet the market sellers ask buyers to confirm it before ordering, because a roll wound the other way does not feed as the printer expects.",
-"Record it once per printer. Before you take an old roll out, photograph it in place with the paper path visible, or mark the side the paper leaves on the core end. Send that photo with the first order and keep it with the printer's records.",
-"Southern Machinery asks for the roll direction with every new printer and confirms it with you before the order is packed. A photo is enough; no drawing is needed.",
-"Add the photo to the changeover instructions at the printer. The next operator mounts the roll correctly the first time.",
-"Send us the photo of your old roll as it sits in the printer, with model and size. " + CT
+"A buyer sends a photo of a jumper and asks: can your machine make this?",
+"A photo alone does not answer the question. A U-shaped jumper is fixed by four dimensions, and without them nobody can say whether a machine fits.",
+"L is the span between the two legs. H1 and H2 are the two lead (leg) lengths. W is the wire diameter. With these four values the machine choice is usually clear.",
+"On the SM-500 the span is adjustable from 5 to 30 mm and the wire diameter is 0.5-0.8 mm with one die set per diameter. The catalogue table gives lead lengths of H1 3-8 mm and H2 1-12 mm, a range Southern Machinery confirms per order. The SM-506 takes wire from 0.5 to 1.2 mm for special shapes.",
+"Measure L, H1, H2 and W for each jumper on your board and write them in one table. Mark the shapes that are not a simple U.",
+"Send us the table or the drawing and we confirm the setup. " + CT
 ],
 [
-"After a wipe the stencil underside looks clean, and the AOI still finds small fibres on pads of the next board.",
-"A wipe that leaves fibres behind trades one defect for another. Loose fibres are carried into apertures and onto pads, where they disturb paste release and solder joints. Paper that sheds lint is therefore a print-quality problem, not only a housekeeping one.",
-"Judge wiping paper by what it leaves behind as well as by what it removes. Check the stencil underside after a test wipe under good light, and look for fibres on pads in the first board after the wipe.",
-"Southern Machinery wiping paper is a two-layer hydroentangled web of long-fibre wood pulp and polyester with a near lint-free surface. The pulp side absorbs, the polyester side keeps the web together, and the rolls are packed against dust until use.",
-"Make the test wipe part of every new roll batch or new supplier: one dry wipe, one wet wipe, one look at the underside and the first board.",
-"Tell us your printer and the cleaning mode you run. " + CT
+"Two production engineers look at the same catalogue page and pick different machines - and both can be right.",
+"Jumper forming machines are built for one of two jobs: very high volumes of a few standard shapes, or many different shapes in smaller runs. A machine bought for the wrong job either sits idle or holds up the line.",
+"Choose by the shape first and the volume second. Standard U-shaped and straight jumpers in large numbers need speed; many bent shapes need flexibility.",
+"The SM-500 is full mechanical with a counter and makes U-shaped jumpers at up to 7,200 pcs/h without compressed air. The SM-506 uses a PLC, a touch screen, a stepper wire feed and a multi-group die combination to form U, L, Z, zigzag and multi-bend parts from 0.5-1.2 mm wire at 3,600 pcs/h, and needs compressed air.",
+"Sort your jumper list into standard U-shapes and everything else. The larger group usually decides the first machine.",
+"Send us the sorted list and the daily quantity and we recommend the machine. " + CT
 ],
 [
-"A line buys the widest roll that fits the printer, because wider sounds safer, and uses more paper than it needs every shift.",
-"Paper width does not have to match the core length. For each core length there is a range of widths - 200 to 400 mm on a 410 mm GKG core, 200 to 510 mm on a 530 mm DEK core. A roll narrower than the print area leaves residue at the edges; a roll much wider than it cleans stencil that never prints.",
-"Choose the width from the stencil: the print area of your largest regular job plus a margin. If boards vary widely, standardise on two widths per printer rather than one width for everything.",
-"Southern Machinery offers each core length in the market's standard widths, for example 200, 250, 300, 350, 380 and 400 mm on 410 mm cores, and makes custom widths on request. The size selector lists the widths per printer brand.",
-"Review the width when a new product family arrives at the printer. A wider board may need a wider roll; a smaller one may let you save paper.",
-"Send us your printer model and the print area of your largest stencil. " + CT
+"Some machines need an engineer with a laptop before the first part comes out. Others need a spanner.",
+"On a job as repetitive as cutting and bending wire, every electronic part is one more thing to set up, update or replace. For a standard U-jumper, the motion is the same thousands of times an hour.",
+"A shaft-driven mechanism ties feeding, cutting and forming to one rotation, so each stroke repeats the last one.",
+"The SM-500 uses shaft-driven cutting and forming dies on a full mechanical structure, with Japan SKD11 tools and Omron / Delixi electrical parts. It sits on a bench at L320 x W300 x H490 mm and runs from 220 VAC (catalogue values; power and weight to be confirmed).",
+"Ask who on your team will set the machine up and keep it running, and choose the control type they can live with.",
+"Ask us for the SM-500 setup steps for your jumper size. " + CT
 ],
 [
-"Halfway through a wet wipe the paper tears, the printer stops and the operator rethreads the roll while boards wait.",
-"Under-stencil cleaning often runs wet: solvent is sprayed onto the paper before it is pressed against the stencil. Paper that is strong dry and weak wet will tear at exactly that moment, and the partial wipe leaves residue behind.",
-"Ask two questions of any wiping paper: does it absorb the solvent and paste quickly, and does it stay intact when soaked? Test it with your own solvent on your own printer before switching a whole line.",
-"Southern Machinery wiping paper combines natural wood pulp, which soaks up water and oil, with polyester, which gives it tensile strength and flexibility. It is used dry or with stencil cleaning solvents.",
-"Keep the test record: solvent, wipe mode, result. When the solvent or the paste changes, repeat the test.",
-"Tell us the printer and the solvent you use. " + CT
+"\"How many machines do we need?\" is usually asked after the purchase order, not before.",
+"Jumper demand is easy to underestimate: a few jumpers per board turn into tens of thousands per day on a busy line. Too little capacity means jumpers become the bottleneck; too much means a machine stands idle.",
+"Work from the daily volume: PCBs per day times jumpers per PCB gives the jumpers you need. Divide by the machine output to get machine hours, and by your running hours to get the number of machines.",
+"Use the catalogue output as the starting point - up to 7,200 pcs/h on the SM-500 and 3,600 pcs/h on the SM-506 - and remember it is a maximum that depends on span, shape and setup. The calculator on this page does the arithmetic and labels the result as an estimate.",
+"Enter your own numbers in the calculator and keep a margin for changeovers and coil changes.",
+"Send us the result and your jumper list, and we check it against the machine. " + CT
 ],
 [
-"The printer stops for a cleaning error, and the store room has rolls - for a different printer.",
-"Wiping roll usage is predictable. It follows prints per day, the cleaning interval and the paper advance per wipe, all of which are settings in the printer. Yet rolls are often reordered only when the last one is mounted.",
-"Calculate it once per printer: prints per day divided by prints between wipes gives wipes per day; multiplied by the paper per wipe and the working days it gives metres per month; divided by the roll length it gives rolls per month. The planner on this page does the arithmetic with your own settings.",
-"Southern Machinery supplies rolls for every printer on the line from one source, sized and labelled by printer, so stock can be kept per printer rather than per guess.",
-"Set a minimum stock of one spare roll per printer plus the monthly usage, and review it when cleaning settings change.",
-"Send us your printer list and monthly usage, and we quote the set. " + CT
+"The drawing shows a jumper with a step in it, and the standard U-jumper machine cannot make it.",
+"Not every jumper is a simple U. Some boards need offset or K-bend jumpers to clear a component; some designs need a Teflon sleeve over the wire; others use thicker wire or very long spans.",
+"Treat these as die or machine choices, not as reasons to go back to hand forming.",
+"The SM-500K is the SM-500 with a custom K-bend die made to your drawing (code to be confirmed). The SM-506 forms many special shapes from one machine. The SM-505 sleeves, cuts and forms jumpers with 1.2, 1.5 or 2.0 mm Teflon sleeve, and custom versions cover wire up to 1.6 mm, or 1.5-2.0 mm on a heavy-duty bender. Specifications are confirmed per project.",
+"Collect the drawings of every non-standard jumper you use and note the quantity of each.",
+"Send us the drawings and we tell you which machine or die fits. " + CT
 ],
 [
-"An enquiry says 'SMT wiping paper, 20 rolls' and starts a week of questions before a quote is possible.",
-"A wiping roll is defined by more than its name. Without the printer model, core length, paper width, roll length, core opening and roll direction, any supplier has to guess or ask, and a guess that is wrong costs a delivery.",
-"Send five things with the first enquiry: printer brand and model; core length; paper width; core opening (or a photo of the core end); and roll direction (a photo of the old roll in place). Add quantity per printer.",
-"Southern Machinery checks these five points against its size table and confirms them in writing with the quotation, so the roll that arrives is the roll that fits.",
-"Keep the confirmed specification as your reference for repeat orders: one line per printer, with the SM code.",
-"Send the five details and the quantity. " + CT
+"A first enquiry that says only \"jumper machine, price?\" usually takes several emails before the right answer comes back.",
+"The right jumper machine depends on a handful of facts: the shape, the dimensions, the wire, the volume and the power at your site. Without them any recommendation is a guess.",
+"Send everything at once and you get the matching machine in the first reply.",
+"Southern Machinery needs: the jumper drawing or a sample photo with span L and lead lengths H1 / H2; wire type and diameter; jumpers needed per day; any special shapes or sleeves; and the power supply at your site. We reply with the matching code and a written quotation; price and terms are quoted per order.",
+"Copy the list above into your enquiry and fill in each line.",
+CT
 ],
 ]
+assert len(B) == 8 and all(len(x) == 6 for x in B)
 if __name__ == "__main__":
-    assert len(B) == 8 and all(len(x) == 6 for x in B)
     json.dump(B, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("blogs", len(B))
+    print(len(B), "articles")

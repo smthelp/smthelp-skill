@@ -1,26 +1,36 @@
-# SM stencil wiping paper roll price list (adapted from squeegee-kit/quote/make_quote.py, 2026-11-19).
-# Reads ROWS (cny per SKU) from ../models.py; USD = round(CNY x 2 / 6.6) via models.usd().
-# DO NOT RENDER until Jason has set the price basis and filled cny in models.py.
-# usage: python3 quote/make_quote.py              -> refuses while any offered row has cny None
-#        python3 quote/make_quote.py --skip-unpriced   -> renders only rows that have a cny (lists the skipped ones)
-import sys, os, datetime
-D = os.path.dirname(os.path.abspath(__file__)); K = os.path.dirname(D); sys.path.insert(0, K)
+# SM USD price list / quotation (XLSX + PDF) - the ONLY output that carries prices (taobao-to-sm-marketing v2).
+# Reads ROWS from ../models.py; USD = round(CNY x markup / fx) via models.usd() (Jason's rule: x 2 / 6.6, integer USD).
+# Texts come from kit.yaml:  quote.title (default product.name_en), quote.notes [..] (default GENERIC_NOTES),
+#                            quote.images [2 file names in assets/], quote.unit ("unit" / "roll" / "rack" ...), quote.qno ("SM-Q-JF").
+# Output: out/quote/Southern-Machinery-Price-List-<slug without SM->-USD.{xlsx,pdf}
+# DO NOT RENDER until Jason has named the price basis (shop + rule) and cny is filled in models.py.
+# usage: python3 quote/make_quote.py                  -> refuses while any offered row has cny None
+#        python3 quote/make_quote.py --skip-unpriced  -> renders only priced rows (lists the skipped ones)
+# Offered rows: status listed / single / table. status "custom" (other shops' different products) is never priced here.
+import sys, os, re, datetime, glob
+D = os.path.dirname(os.path.abspath(__file__)); K = os.path.dirname(D); sys.path.insert(0, K); sys.path.insert(0, os.path.join(K, "tools"))
 from models import ROWS, GROUPS, usd
+from kitcfg import get, prefix, product_word, repo_skill
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.drawing.image import Image as XImg
 
-QNO = "SM-Q-WP-" + datetime.date.today().strftime("%Y%m%d"); DATE = datetime.date.today().isoformat()
+UNIT = get("quote.unit", "unit")
+QNO = get("quote.qno", "SM-Q-" + "".join(w[0] for w in product_word().split("-") if w)[:4].upper()) + "-" + datetime.date.today().strftime("%Y%m%d")
+DATE = datetime.date.today().isoformat()
 GREEN, TEAL, DARK = "90C641", "0AA5A5", "003141"
-TITLE = "SMT Stencil Wiping Paper Rolls - sized for DEK, MPM, GKG, Desen, Panasonic, Yamaha and more"
-TERMS = [
- "Unit price per roll. Size = core (tube) length x paper width x roll length, e.g. 410 x 300 mm x 10 m.",
- "Before ordering please confirm: printer brand and model, core length, paper width, core opening (cross slot / straight slot / 12 inner grooves / paper tube) and roll direction - a photo of the old roll is the fastest way.",
- "Material: natural wood pulp + polyester, hydroentangled two-layer web, low lint, absorbs water and oil, usable with stencil cleaning solvents. Composition and basis weight confirmed per batch.",
- "Custom widths, lengths, width-only rolls and 200 x 200 mm sheets on request. Rows marked 'size table' are confirmed per order.",
- "Printer brand names identify compatible printers only; Southern Machinery is not affiliated with them.",
- "Price basis: [to be confirmed by Southern Machinery]. Payment terms, lead time and validity: [to be confirmed by Southern Machinery].",
+TITLE = get("quote.title") or get("product.name_en", "")
+GENERIC_NOTES = [
+ f"Unit price per {UNIT}. Dimensions = length x width x height unless stated.",
+ "Before ordering please confirm the model code, the application details and the quantity.",
+ "Models marked as custom versions are quoted on request.",
+ "Brand names, if any, identify compatible equipment only; Southern Machinery is not affiliated with them.",
+ "Price basis: [to be confirmed by Southern Machinery]. Payment terms, delivery time and validity: [to be confirmed by Southern Machinery].",
 ]
+TERMS = get("quote.notes") or GENERIC_NOTES
+LOGO = os.path.join(K, "sm-logo.png")
+if not os.path.exists(LOGO): LOGO = os.path.join(repo_skill("smt-brand-kit"), "assets", "brand", "sm-logo.png")
+IMGS = get("quote.images") or [os.path.basename(p) for p in sorted(glob.glob(os.path.join(K, "assets", "*.jp*g")) + glob.glob(os.path.join(K, "assets", "*.png")))[:2]]
 OPEN = ("listed", "single", "table")   # which model status rows are offered
 
 def items(skip_unpriced):
@@ -33,21 +43,21 @@ def items(skip_unpriced):
     out = []
     for r in rows:
         if r["cny"] is None: continue
-        model = r["model"] + ("  (size table - confirm)" if r["status"] == "table" else "")
-        out.append(dict(g=r["group"], code=r["code"], model=model, size=r["size"], opening=r["opening"], cny=r["cny"], usd=usd(r["cny"])))
+        model = (r.get("name_en") or r["model"]) + ("  (size table - confirm)" if r["status"] == "table" else "")
+        out.append(dict(g=r["group"], code=re.sub(r"\s*\[待确认\]", "", r["code"]), model=model, size=r["size"], opening=r["opening"], cny=r["cny"], usd=usd(r["cny"])))
     if not out: sys.exit("STOP: no priced rows.")
     return out
 
-HDR = ["No.", "SM code", "Printer / fit", "Size (core x width x length)", "Core / opening", "USD / roll", "Qty", "Amount (USD)"]
+HDR = get("quote.headers") or ["No.", "SM code", "Description", "Size", "Key specifications", f"USD / {UNIT}", "Qty", "Amount (USD)"]
 
 def xlsx(path, it):
     wb = Workbook(); ws = wb.active; ws.title = "Price list"
     thin = Side(style="thin", color="BBBBBB"); B = Border(left=thin, right=thin, top=thin, bottom=thin)
     for i, w in enumerate([6, 24, 32, 28, 26, 12, 8, 14]): ws.column_dimensions[chr(65 + i)].width = w
-    ws.row_dimensions[1].height = 48; ws.add_image(XImg(os.path.join(K, "sm-logo.png")), "A1")
+    ws.row_dimensions[1].height = 48; ws.add_image(XImg(LOGO), "A1")
     ws.merge_cells("D1:H1"); ws["D1"] = "PRICE LIST / QUOTATION"; ws["D1"].font = Font(bold=True, size=20, color=DARK); ws["D1"].alignment = Alignment(horizontal="right", vertical="center")
     r = 3
-    for k, v in [("Product", TITLE), ("Quotation No.", QNO), ("Date", DATE), ("To", "[Customer name / company]"), ("Currency", "USD, unit price per roll"),
+    for k, v in [("Product", TITLE), ("Quotation No.", QNO), ("Date", DATE), ("To", "[Customer name / company]"), ("Currency", f"USD, unit price per {UNIT}"),
                  ("From", "Southern Machinery | info@smthelp.com | WhatsApp +86 136 0256 2576 | www.smthelp.com")]:
         ws.cell(r, 2, k).font = Font(bold=True, color=DARK); ws.merge_cells(start_row=r, start_column=3, end_row=r, end_column=8); ws.cell(r, 3, v); r += 1
     r += 1; first = None; n = 1
@@ -98,16 +108,16 @@ h2{{background:#90C641;color:#fff;font-size:10.5pt;padding:4px 8px;margin:10px 0
 .hero{{display:flex;gap:10px;align-items:center;margin:8px 0}} .hero img{{height:105px;border:1px solid #ddd}}
 ol{{margin:4px 0 0 16px;padding:0}} li{{margin-bottom:3px}}
 </style></head><body>
-<div class=top><img src="file://{K}/sm-logo.png" style="height:44px"><h1>PRICE LIST / QUOTATION</h1></div>
-<div class=hero><img src="file://{K}/assets/01-rolls-hero.jpg"><img src="file://{K}/assets/07-core-types.jpg">
+<div class=top><img src="file://{LOGO}" style="height:44px"><h1>PRICE LIST / QUOTATION</h1></div>
+<div class=hero>{"".join(f'<img src="file://{K}/assets/{n}">' for n in IMGS)}
 <table class=meta><tr><td><b>Product</b></td><td>{TITLE}</td></tr><tr><td><b>Quotation No.</b></td><td>{QNO}</td></tr><tr><td><b>Date</b></td><td>{DATE}</td></tr>
-<tr><td><b>To</b></td><td>[Customer name / company]</td></tr><tr><td><b>Currency</b></td><td>USD, unit price per roll</td></tr></table></div>
+<tr><td><b>To</b></td><td>[Customer name / company]</td></tr><tr><td><b>Currency</b></td><td>USD, unit price per {UNIT}</td></tr></table></div>
 {body}<h2>Notes</h2><ol>{''.join(f'<li>{t}</li>' for t in TERMS)}</ol></body></html>"""
     HTML(string=html).write_pdf(path)
 
 if __name__ == "__main__":
     it = items("--skip-unpriced" in sys.argv)
     o = os.path.join(K, "out", "quote"); os.makedirs(o, exist_ok=True)
-    base = os.path.join(o, "Southern-Machinery-Price-List-SMT-Stencil-Wiping-Paper-Rolls-USD")
+    base = os.path.join(o, f"Southern-Machinery-Price-List-{product_word()}-USD")
     xlsx(base + ".xlsx", it); pdf(base + ".pdf", it)
     for x in it: print(x["g"], x["code"], x["cny"], x["usd"])

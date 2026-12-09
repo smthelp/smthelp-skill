@@ -1,0 +1,247 @@
+{
+ "format": "landscape",
+ "product_label": "Southern Machinery AI Radial Splicing Tape",
+ "voice": "en-US-AndrewNeural",
+ "outro": {
+  "title": "AI Radial Splicing Tape",
+  "subtitle": "3, 5 and 6-hole · Southern Machinery",
+  "image": "assets/03-sm-rolls.jpg"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "still",
+   "media": [
+    "assets/13-splice-on-tape.jpg"
+   ],
+   "box": "v",
+   "kicker": "RADIAL AUTO-INSERTION",
+   "head": "Splice the next reel.\nKeep inserting.",
+   "bullets": [
+    "Joins two radial component tapes",
+    "No re-threading at a reel change",
+    "For radial (vertical) inserters"
+   ],
+   "vo": [
+    [
+     "When a radial reel runs out, the next one has to be threaded through the feeder.",
+     "When a radial reel runs out, the next one must be threaded through the feeder."
+    ],
+    [
+     "An A I splice joins the two tapes, so the feeder keeps driving.",
+     "An AI splice joins the two tapes, so the feeder keeps driving."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-diecut.mp4",
+     "a": 0,
+     "b": 5.3
+    }
+   ],
+   "kicker": "PRECISION DIE-CUT",
+   "head": "Holes that match\nthe feed holes",
+   "bullets": [
+    "Die-cut on both faces",
+    "Enlarged holes",
+    "Sprocket drives through the joint"
+   ],
+   "vo": [
+    [
+     "Each splice is die-cut on both faces, with enlarged holes that match the feed holes.",
+     "Die-cut on both faces, with enlarged holes that match the feed holes."
+    ],
+    [
+     "The sprocket drives straight through the joint.",
+     "The sprocket drives straight through the joint."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-rolls-holes.mp4",
+     "a": 0,
+     "b": 2.7
+    },
+    {
+     "src": "video-src/c-rolls-close.mp4",
+     "a": 0,
+     "b": 2.7
+    }
+   ],
+   "kicker": "FORMATS",
+   "head": "3, 5 or 6 holes",
+   "bullets": [
+    "3-hole and 5-hole standard",
+    "6-hole: oval or full-round holes",
+    "500 or 1,000 splices per roll"
+   ],
+   "vo": [
+    [
+     "Choose three, five or six holes. Six-hole comes with oval or full-round holes.",
+     "3, 5 or 6 holes; 6-hole with oval or full-round holes."
+    ],
+    [
+     "Each roll holds five hundred or one thousand splices.",
+     "500 or 1,000 splices per roll."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-masking-kraft.mp4",
+     "a": 0,
+     "b": 1.6
+    },
+    {
+     "src": "video-src/c-kraft-blue.mp4",
+     "a": 0,
+     "b": 5.2
+    }
+   ],
+   "kicker": "BACKING",
+   "head": "Masking or\nkraft paper",
+   "bullets": [
+    "Masking paper: high tack, no residue",
+    "Kraft paper: film-coated, smooth face",
+    "Fingers never touch the adhesive"
+   ],
+   "vo": [
+    [
+     "Masking paper leaves no residue. Film-coated kraft paper gives a smooth face.",
+     "Masking paper: no residue. Film-coated kraft paper: a smooth face."
+    ],
+    [
+     "And fingers never touch the adhesive.",
+     "Fingers never touch the adhesive."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "still",
+   "media": [
+    "video-src/steps-portrait.jpg"
+   ],
+   "box": "v",
+   "kicker": "HOW TO SPLICE",
+   "head": "Four steps",
+   "bullets": [
+    "1  Place the running tape on the splice",
+    "2  Butt the new tape on the same holes",
+    "3  Fold the splice over and press",
+    "4  Done: one continuous tape"
+   ],
+   "vo": [
+    [
+     "Splicing takes four steps. Place the running tape on the splice, on the locating holes.",
+     "Step 1: place the running tape on the splice, on the locating holes."
+    ],
+    [
+     "Butt the new tape against it. Fold the splice over and press. Done.",
+     "Step 2: butt the new tape. Step 3: fold and press. Step 4: done."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "specs",
+   "kicker": "AT A GLANCE",
+   "head": "Specifications",
+   "specs": [
+    [
+     "3 / 5 / 6",
+     "holes per splice"
+    ],
+    [
+     "12.7 / 15.0 mm",
+     "radial carrier tape"
+    ],
+    [
+     "500 / 1,000",
+     "splices per roll"
+    ],
+    [
+     "Masking / kraft",
+     "paper backing"
+    ]
+   ],
+   "vo": [
+    [
+     "It suits twelve point seven and fifteen millimetre radial carrier tape.",
+     "For 12.7 mm and 15.0 mm radial carrier tape."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "still",
+   "media": [
+    "assets/01-hero-sm.png"
+   ],
+   "box": "v",
+   "kicker": "ORDER BY CODE",
+   "head": "SCT-031000",
+   "bullets": [
+    "AI 3-hole splice tape, brown",
+    "SCT-051000: AI 5-hole splice tape, brown",
+    "Backing material listed per code"
+   ],
+   "vo": [
+    [
+     "Order by code. For example, S C T zero three one thousand is our A I three-hole splice tape, brown.",
+     "Order by code, e.g. SCT-031000 AI 3-hole splice tape, brown."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "still",
+   "media": [
+    "assets/20-rack.jpg"
+   ],
+   "box": "l",
+   "kicker": "FITS YOUR INSERTER",
+   "head": "Radial inserters",
+   "bullets": [
+    "Panasonic (Panasert)",
+    "Universal Instruments",
+    "TDK, China-made AI",
+    "Not affiliated with these brands"
+   ],
+   "vo": [
+    [
+     "It fits radial inserters such as Panasonic Panasert, Universal Instruments, T D K and China-made A I machines.",
+     "Fits Panasonic (Panasert), Universal Instruments, TDK and China-made radial inserters."
+    ],
+    [
+     "Send us a photo of your tape, and we match the splice.",
+     "Send a photo of your tape - we match the splice."
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "outro",
+   "vo": [
+    [
+     "Southern Machinery A I radial splicing tape.",
+     "Southern Machinery AI Radial Splicing Tape."
+    ]
+   ]
+  }
+ ]
+}

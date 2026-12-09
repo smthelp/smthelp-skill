@@ -1,0 +1,311 @@
+{
+ "format": "landscape",
+ "product_label": "Southern Machinery SMT PCB Magazine Rack",
+ "voice": "en-US-AndrewNeural",
+ "outro": {
+  "title": "SMT PCB Magazine Rack",
+  "subtitle": "ESD · 50 slots · Southern Machinery",
+  "image": "assets/03-rack-355x320x563-studio.jpg"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "still",
+   "media": [
+    "assets/11-rack-loaded-with-pcbs.jpg"
+   ],
+   "box": "v",
+   "kicker": "SMT BOARD HANDLING",
+   "head": "Every board in\nits own slot.",
+   "bullets": [
+    "Feeds automatic PCB loaders",
+    "Collects boards from unloaders",
+    "Stores work-in-process between steps"
+   ],
+   "vo": [
+    [
+     "Between process steps, boards wait on carts, trays and stacks, open to scratches and static.",
+     "Between steps, boards wait on carts, trays and stacks - open to scratches and static."
+    ],
+    [
+     "An E S D magazine rack gives every board its own slot.",
+     "An ESD magazine rack gives every board its own slot."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-slots-a.mp4",
+     "a": 0,
+     "b": 1.9
+    },
+    {
+     "src": "video-src/c-slots-b.mp4",
+     "a": 0,
+     "b": 2.6
+    }
+   ],
+   "kicker": "ESD SLOT PLATES",
+   "head": "50 slots,\n10 mm pitch",
+   "bullets": [
+    "Black static-dissipative PP slot plates",
+    "Boards never touch, rub or stack",
+    "A clear count of boards per rack"
+   ],
+   "vo": [
+    [
+     "Static-dissipative slot plates hold fifty boards on a ten millimetre pitch.",
+     "Static-dissipative slot plates: 50 boards on a 10 mm pitch."
+    ],
+    [
+     "Assemblies never touch, rub or stack.",
+     "Assemblies never touch, rub or stack."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "still",
+   "media": [
+    "assets/12-gear-track-width-adjust-detail.jpg"
+   ],
+   "box": "l",
+   "kicker": "WIDTH ADJUSTMENT",
+   "head": "Set the width\nin seconds",
+   "bullets": [
+    "Buckle lock on a gear track",
+    "No tools on buckle models",
+    "Screw adjustment on selected models"
+   ],
+   "vo": [
+    [
+     "A buckle on a gear track sets the width. No tools needed.",
+     "A buckle on a gear track sets the width. No tools needed."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-frame-floor.mp4",
+     "a": 0,
+     "b": 4.0
+    },
+    {
+     "src": "video-src/c-frame-rotate.mp4",
+     "a": 0,
+     "b": 3.8
+    }
+   ],
+   "kicker": "GALVANISED STEEL FRAME",
+   "head": "Keeps its shape",
+   "bullets": [
+    "Galvanised steel top and base plates",
+    "Carried, stacked or clamped in a loader",
+    "Boards stay square to the push rod"
+   ],
+   "vo": [
+    [
+     "A galvanised steel frame keeps the rack in shape, so boards stay square to the push rod and conveyor.",
+     "A galvanised steel frame keeps boards square to the push rod and conveyor."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "still",
+   "media": [
+    "assets/07-rack-on-magazine-loader.jpg"
+   ],
+   "box": "v",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "kicker": "LOADER TO UNLOADER",
+   "head": "One magazine,\nthe whole line",
+   "bullets": [
+    "Loader, unloader, buffer and storage",
+    "No re-handling between steps",
+    "Tell us your loader model to confirm fit"
+   ],
+   "vo": [
+    [
+     "One magazine moves from loader to unloader, buffer and storage.",
+     "One magazine: loader, unloader, buffer and storage."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "specs",
+   "kicker": "STANDARD RANGE",
+   "head": "Five footprints, 50 slots",
+   "specs": [
+    [
+     "355×320×563",
+     "mm · PCB 350 × 50-250"
+    ],
+    [
+     "355×315×580",
+     "mm · screw, plastic base"
+    ],
+    [
+     "460×400×563",
+     "mm · PCB 460 × 50-330"
+    ],
+    [
+     "535×460×570",
+     "mm · PCB 535 × 50-390"
+    ],
+    [
+     "535×530×570",
+     "mm · PCB 535 × 50-460"
+    ],
+    [
+     "50 / 10 mm",
+     "slots / pitch"
+    ],
+    [
+     "80 °C",
+     "standard slot plates"
+    ],
+    [
+     "120 °C",
+     "heat-resistant (SE)"
+    ]
+   ],
+   "vo": [
+    [
+     "Five standard footprints, from three fifty-five up to five thirty-five millimetres.",
+     "Five standard footprints, from 355 up to 535 mm."
+    ],
+    [
+     "Eighty degree standard, or one twenty degree heat-resistant slot plates.",
+     "80 °C standard or 120 °C heat-resistant slot plates."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "grid",
+   "media": [
+    "assets/04-rack-20-slot-355x320x263-dims.jpg",
+    "assets/05-rack-30-slot-355x320x363-dims.jpg",
+    "assets/03-rack-355x320x563-studio.jpg",
+    "assets/10-rack-narrow-width-setting.jpg"
+   ],
+   "box": "v",
+   "kicker": "COMPACT AND WIDE-SLOT",
+   "head": "20, 25 or\n30 slots",
+   "bullets": [
+    "S6608: 355 × 320 × 263 mm, 20 slots",
+    "S6607: 355 × 320 × 363 mm, 30 slots",
+    "25 slots: 15 mm slot, 20 mm pitch"
+   ],
+   "vo": [
+    [
+     "Compact twenty and thirty-slot racks, plus a twenty-five-slot rack with fifteen millimetre slots.",
+     "Compact 20 and 30-slot racks, plus a 25-slot rack with 15 mm slots."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-alu-front.mp4",
+     "a": 2.0,
+     "b": 7.1
+    },
+    {
+     "src": "video-src/c-alu-stack.mp4",
+     "a": 0,
+     "b": 4.5
+    }
+   ],
+   "kicker": "MADE TO ORDER",
+   "head": "Custom versions",
+   "bullets": [
+    "Aluminium side plates or all-aluminium",
+    "Large 630 × 530 × 570 mm rack",
+    "200 °C and 230 °C versions",
+    "Black and double-column racks"
+   ],
+   "vo": [
+    [
+     "Aluminium, two hundred degree, and larger racks are made to order.",
+     "Aluminium, 200 °C and larger racks are made to order."
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-rows.mp4",
+     "a": 0,
+     "b": 3.1
+    }
+   ],
+   "kicker": "SHIPPED FLAT",
+   "head": "Assembled\non site",
+   "bullets": [
+    "Racks ship as parts",
+    "Smaller cartons per rack",
+    "Lower freight volume on export orders",
+    "Assembly guide available"
+   ],
+   "vo": [
+    [
+     "Racks ship flat, with an assembly guide.",
+     "Racks ship flat, with an assembly guide."
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "still",
+   "media": [
+    "assets/01-rack-355x320x563-standard-photo.jpg"
+   ],
+   "box": "v",
+   "kicker": "HOW TO ORDER",
+   "head": "Send us",
+   "bullets": [
+    "PCB length, width and thickness",
+    "Loader / unloader model",
+    "Boards per rack: 20, 25, 30 or 50",
+    "Highest temperature and quantity"
+   ],
+   "vo": [
+    [
+     "Send your board size and loader model. We match the rack.",
+     "Send your board size and loader model - we match the rack."
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "outro",
+   "vo": [
+    [
+     "Southern Machinery E S D P C B magazine racks.",
+     "Southern Machinery ESD PCB magazine racks."
+    ]
+   ]
+  }
+ ],
+ "rate": "+2%"
+}

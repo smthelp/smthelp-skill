@@ -1,0 +1,43 @@
+=== PROMO (16:9) ===
+Title options:
+1. ESD SMT PCB Magazine Rack, 50 Slots, Adjustable 355-535 mm | Southern Machinery
+2. Every Board in Its Own Slot: ESD PCB Magazine Rack for Loaders and Unloaders
+3. How to Choose an SMT PCB Magazine Rack - Size, Slots and 80 °C vs 120 °C
+
+Description:
+Between process steps, PCBs often wait on carts, trays and stacks. Southern Machinery's ESD SMT PCB magazine racks give every board its own slot - from loader to unloader, buffer and storage.
+• Black static-dissipative polypropylene (PP) slot plates, 50 slots on a 10 mm pitch
+• Buckle (gear-track) width adjustment - no tools on buckle models; screw adjustment on selected models
+• Galvanised steel top and base plates keep the rack square to the loader push rod and conveyor
+• Five standard footprints: 355 x 320 x 563, 355 x 315 x 580, 460 x 400 x 563, 535 x 460 x 570 and 535 x 530 x 570 mm, for boards from 350 x (50-250) mm to 535 x (50-460) mm
+• Standard 80 °C slot plates (S6601 series) or heat-resistant 120 °C slot plates (SE6601 series)
+• Compact racks S6608 (355 x 320 x 263 mm, 20 slots) and S6607 (355 x 320 x 363 mm, 30 slots); 25-slot rack with 15 mm slots and 20 mm pitch
+• Made to order: aluminium side plates, all-aluminium racks, large 630 x 530 x 570 mm rack, 200 °C and 230 °C versions, black and double-column racks
+• Shipped flat as parts with an assembly guide
+
+To order, send your PCB length, width and thickness, your loader / unloader model, boards per rack (20, 25, 30 or 50), the highest process temperature and the quantity. We match the rack.
+Email: info@smthelp.com
+WhatsApp: +86 136 0256 2576 (https://api.whatsapp.com/send?phone=+8613602562576)
+Website: https://www.smthelp.com
+
+Chapters:
+0:00 Every board in its own slot
+0:11 ESD slot plates and width adjustment
+0:24 Galvanised frame, loader to unloader
+0:36 Five standard footprints, 80 °C or 120 °C
+0:47 Compact racks and custom versions
+0:58 Shipping, how to order and contact
+
+Tags:
+SMT PCB magazine rack, ESD magazine rack, PCB magazine rack, anti-static PCB magazine, PCB loader magazine, PCB unloader magazine, SMT magazine rack 355 x 320 x 563, adjustable PCB magazine, ESD PCB storage rack, heat-resistant magazine rack 120 °C, aluminium magazine rack, 50 slot PCB rack, 10 mm pitch magazine, PCB turnover rack, SMT line board storage, compact 20 slot PCB magazine rack, wide slot magazine rack, Southern Machinery, SMThelp
+
+Hashtags: #SMT #PCBAssembly #ESD #EMS #ElectronicsManufacturing
+
+Contact: info@smthelp.com · WhatsApp +86 136 0256 2576 · www.smthelp.com
+
+=== SHORTS (9:16) ===
+Title: Every PCB in its own slot - ESD magazine rack #SMT #Shorts
+Description:
+ESD SMT PCB magazine rack for loaders and unloaders: 50 slots, 10 mm pitch, static-dissipative slot plates, gear-track buckle width adjustment, five sizes up to 535 mm, 80 °C or 120 °C. Southern Machinery · info@smthelp.com · WhatsApp +86 136 0256 2576 · www.smthelp.com
+#SMT #ESD #PCBA #Shorts
+Tags: SMT PCB magazine rack, ESD magazine rack, PCB loader magazine, PCB unloader magazine, 50 slot PCB rack, Southern Machinery

@@ -1,0 +1,250 @@
+SOUTHERN MACHINERY - SMT PCB MAGAZINE RACK (ESD)
+English marketing copy pack, draft v1 (2026-11-21)
+All figures come from the kit fact table. Items marked [to be confirmed] wait for Southern Machinery's confirmation before publishing.
+Model codes marked [to be confirmed] are proposed codes in the existing S66xx family.
+
+==================================================================
+1. PRODUCT TITLES
+==================================================================
+Main title:
+Southern Machinery ESD SMT PCB Magazine Rack - Adjustable 50-Slot Loader / Unloader Magazine, 355 to 535 mm
+
+Short title (catalog / table row):
+SMT PCB ESD Magazine Rack, S6601 Series
+
+Variant titles:
+- S6601  ESD magazine rack 355 x 320 x 563 mm, 50 slots, buckle adjustment, 80 °C
+- S6601A ESD magazine rack 355 x 315 x 580 mm, 50 slots, plastic base, screw adjustment, 80 °C
+- SE6601 / SE6602 / SE6603 / SE6604  Heat-resistant 120 °C ESD magazine racks, 355 to 535 mm
+- S6608 / S6607  Compact ESD magazine racks, 20 or 30 slots
+- S6601-25W  Wide-slot rack, 25 slots, 15 mm slot width, 20 mm pitch [code to be confirmed]
+- S6602  Aluminium high-temperature magazine rack 460 x 400 x 563 mm [temperature rating to be confirmed]
+
+SEO title (57 characters):
+ESD SMT PCB Magazine Rack, 50 Slots | Southern Machinery
+
+==================================================================
+2. SHORT PITCH
+==================================================================
+Tagline (6 words):
+Every board in its own slot.
+
+Headline:
+Adjustable ESD magazine racks that carry PCBs from loader to unloader, store work-in-process and keep boards apart.
+
+Subhead:
+Galvanised steel top and base, black ESD polypropylene slot plates on a 10 mm pitch, and a buckle (gear-track) adjuster that sets the width for your board in seconds. Five footprints from 355 to 535 mm, standard 80 °C or heat-resistant 120 °C slot plates.
+
+One-paragraph answer (quotable, 78 words):
+An SMT PCB magazine rack is the slotted ESD carrier that feeds boards into an automatic PCB loader and collects them from an unloader. Southern Machinery's racks use a galvanised steel frame with black static-dissipative PP slot plates, 50 slots on a 10 mm pitch, and buckle or screw width adjustment. Five standard footprints take boards from 350 x (50-250) mm up to 535 x (50-460) mm, with 80 °C, 120 °C and aluminium high-temperature versions.
+
+==================================================================
+3. FAB BULLETS (Feature -> Advantage -> Benefit)
+==================================================================
+1. ESD polypropylene slot plates
+   Feature: Black static-dissipative PP slot plates on every model.
+   Advantage: Boards rest on ESD-safe material instead of loose trays or carts.
+   Benefit: Fewer static-related failures on sensitive SMD parts between process steps. Resistance range [to be confirmed].
+
+2. 50 slots on a 10 mm pitch
+   Feature: 50 numbered slots, 10 mm apart, on the standard racks.
+   Advantage: Each board sits in its own slot, so assemblies never touch, rub or stack.
+   Benefit: Less handling damage and a clear count of boards per rack.
+
+3. Buckle (gear-track) width adjustment
+   Feature: A gear track with a buckle lock moves the slot plate to the board width; screw adjustment on selected models.
+   Advantage: Change the rack from one board width to another without tools on the buckle models.
+   Benefit: One rack follows your product changes instead of a rack per product.
+
+4. Galvanised steel frame and base
+   Feature: Galvanised steel top and base plates on a metal frame.
+   Advantage: The rack keeps its shape when it is carried, stacked on a cart or clamped in a loader.
+   Benefit: Boards stay square to the loader push rod and conveyor.
+
+5. Sized for automatic loaders and unloaders
+   Feature: Standard outer sizes 355 x 320 x 563, 460 x 400 x 563, 535 x 460 x 570 and 535 x 530 x 570 mm.
+   Advantage: The same magazine moves between loader, unloader, buffer and storage.
+   Benefit: Boards go from line to storage to the next process without re-handling. Tell us your loader model to confirm the fit.
+
+6. Temperature grades
+   Feature: Standard 80 °C slot plates, heat-resistant 120 °C slot plates, aluminium high-temperature versions [rating to be confirmed].
+   Advantage: Choose the grade for the process the rack goes through.
+   Benefit: Use racks beside warm process steps or in ageing chambers within the stated rating.
+
+7. Shipped flat
+   Feature: Racks ship as parts and are assembled on site.
+   Advantage: Smaller cartons per rack.
+   Benefit: Lower freight volume on export orders. Assembly guide available.
+
+==================================================================
+4. SPECIFICATION TABLE (standard rack S6601)
+==================================================================
+Model ................. S6601
+Outer size (L x W x H) .. 355 x 320 x 563 mm
+PCB size ............... 350 x (50-250) mm
+Slots .................. 50
+Slot pitch ............. 10 mm
+Slot width / depth ..... 5 mm / 3-3.5 mm [to be confirmed]
+Adjustment ............. buckle on gear track
+Frame / base ........... galvanised steel
+Slot plates ............ black ESD polypropylene (PP)
+Surface resistance ..... [to be confirmed]
+Temperature ............ 80 °C (SE6601: 120 °C slot plates)
+Load rating ............ [to be confirmed]
+Net weight ............. [to be confirmed]
+Delivery form .......... flat-packed parts, assembled on site
+
+==================================================================
+5. SELECTION TABLE
+==================================================================
+STANDARD RANGE
+Code                 Outer size L x W x H    PCB size               Slots  Temp     Adjustment
+S6601                355 x 320 x 563 mm      350 x (50-250) mm      50     80 °C    buckle / gear track
+S6601A               355 x 315 x 580 mm      350 x (80-250) mm      50     80 °C    screw, plastic base
+S6602-P [tbc]        460 x 400 x 563 mm      460 x (50-330) mm      50     80 °C    buckle / gear track
+S6603-P [tbc]        535 x 460 x 570 mm      535 x (50-390) mm      50     80 °C    buckle / gear track
+S6604-P [tbc]        535 x 530 x 570 mm      535 x (50-460) mm      50     80 °C    buckle / gear track
+SE6601               355 x 320 x 563 mm      350 x (50-250) mm      50     120 °C   buckle / gear track
+SE6602               460 x 400 x 563 mm      460 x (50-330) mm      50     120 °C   buckle / gear track
+SE6603               535 x 460 x 570 mm      535 x (50-390) mm      50     120 °C   buckle / gear track
+SE6604               535 x 530 x 570 mm      535 x (50-460) mm      50     120 °C   buckle / gear track
+S6608             355 x 320 x 263 mm      350 x (50-250) mm      20     80 °C    buckle / gear track
+S6607             355 x 320 x 363 mm      350 x (50-250) mm      30     80 °C    buckle / gear track
+S6601-25W [tbc]      355 x 320 x 563 mm      350 x (50-250) mm      25     80 °C    buckle; 15 mm slot, 20 mm pitch
+S6601-AL [tbc]       355 x 320 x 563 mm      350 x (50-250) mm      50     high temp [tbc]  aluminium, buckle
+S6602                460 x 400 x 563 mm      460 x (50-330) mm      50     high temp [tbc]  aluminium, buckle
+S6601-ALS [tbc]      355 x 320 x 563 mm      350 x (50-250) mm      50     80 °C    aluminium slot rails [tbc]
+[tbc] = to be confirmed
+
+CUSTOM VERSIONS (made to order - send your drawing or board size)
+- S6604A large rack 630 x 530 x 570 mm
+- All-aluminium magazine rack / plug-in board box, 355 x 320 x 563 mm and other sizes
+- Racks with aluminium side plates: 355 x 320 x 563, 535 x 460 x 570, 535 x 530 x 570 mm
+- 200 °C oven-grade racks (heat-resistant side plates or whole frame, screw adjustment)
+- 230 °C screw-adjust racks
+- Black whole-plate and all-black heat-resistant racks
+- Double-column rack, 355 x 320 x 563 mm
+- Mini 10-slot rack, 355 x 320 x 163 mm
+- Side-aligned base rack with aluminium slot rails
+- Belt-adjust rack; thickened plastic-base rack
+- Reinforced (heavy-duty) rack
+- 25-slot rack with 5 mm slots
+- Rolling base for one or two 355 x 320 x 563 racks
+Specifications of custom versions are confirmed per order.
+
+==================================================================
+6. WEBSITE DESCRIPTION
+==================================================================
+SMT PCB ESD Magazine Rack - S6601 / SE6601 Series
+
+The magazine rack is where a PCB waits: before the printer, after reflow, between SMT and THT, on the way to test. Southern Machinery's ESD magazine racks give every board its own slot. A galvanised steel frame carries black static-dissipative polypropylene slot plates with 50 slots on a 10 mm pitch, and a buckle on a gear track moves the slot plate to your board width.
+
+Choose from five standard footprints - 355 x 320 x 563, 355 x 315 x 580, 460 x 400 x 563, 535 x 460 x 570 and 535 x 530 x 570 mm - for boards from 350 x (50-250) mm to 535 x (50-460) mm. Slot plates come in a standard 80 °C grade or a heat-resistant 120 °C grade. Compact 20 and 30-slot racks suit short runs and bench lines; a 25-slot rack with 15 mm slots takes taller or thicker assemblies; aluminium versions cover higher temperatures [rating to be confirmed].
+
+How to set the width:
+1. Lift the buckle on the gear track.
+2. Slide the slot plate until your board sits in the slots with a little clearance.
+3. Close the buckle. The plate is locked.
+
+Racks are shipped flat as parts and assembled on site with the assembly guide.
+
+Before ordering, please send:
+1. PCB length, width and thickness
+2. Loader / unloader model, or the magazine size it takes
+3. Number of boards per rack (20, 25, 30 or 50)
+4. Highest temperature the rack will see
+5. Quantity
+
+Southern Machinery (Shenzhen, since 2011) supplies SMT and THT lines, PCB loaders, unloaders and conveyors, so the rack is matched to the board-handling equipment around it.
+Contact: info@smthelp.com | WhatsApp +86 136 0256 2576 | www.smthelp.com
+
+==================================================================
+7. LINKEDIN POST (about 160 words)
+==================================================================
+Where do your boards wait between process steps?
+
+On many lines the answer is a cart, a tray or a stack. Each one is a chance for a scratched board, a bent lead or a static hit.
+
+An ESD magazine rack gives every PCB its own slot. Our S6601 series:
+- 50 slots on a 10 mm pitch
+- black static-dissipative PP slot plates on a galvanised steel frame
+- buckle-and-gear-track width adjustment - set the width without tools
+- five footprints from 355 x 320 x 563 to 535 x 530 x 570 mm, boards up to 535 x (50-460) mm
+- 80 °C standard or 120 °C heat-resistant slot plates
+- compact 20 / 30-slot racks and a 25-slot wide-slot rack
+
+Same rack from loader to unloader to storage.
+
+Need a size or temperature that is not on the list? Send us the board size - custom versions are made to order.
+
+info@smthelp.com | WhatsApp +86 136 0256 2576 | www.smthelp.com
+
+#SMT #PCBassembly #ESD #EMS #Electronicsmanufacturing #MagazineRack
+
+==================================================================
+8. EDM PARAGRAPH
+==================================================================
+Subject: ESD magazine racks for your loader and unloader - five sizes, 80 °C or 120 °C
+
+Every board in its own slot. Southern Machinery's ESD PCB magazine racks have 50 slots on a 10 mm pitch, black static-dissipative PP slot plates and a galvanised steel frame, with buckle width adjustment on a gear track. Standard sizes run from 355 x 320 x 563 mm (boards 350 x 50-250 mm) to 535 x 530 x 570 mm (boards 535 x 50-460 mm), in 80 °C or 120 °C grades, plus compact 20 / 30-slot and aluminium versions. Reply with your board size and loader model and we will send the matching rack and a quotation.
+
+==================================================================
+9. WHATSAPP BLURB (58 words)
+==================================================================
+Hi, this is Southern Machinery. We supply ESD SMT PCB magazine racks: 50 slots, 10 mm pitch, ESD PP slot plates, buckle width adjustment. Sizes 355 x 320 x 563 to 535 x 530 x 570 mm, 80 °C or 120 °C, plus 20 / 30-slot and custom versions. Send me your PCB size and loader model and I will match the rack.
+
+==================================================================
+10. SEO KEYWORDS
+==================================================================
+Primary: SMT PCB magazine rack; ESD magazine rack; PCB magazine rack; anti-static PCB magazine
+Secondary: PCB loader magazine; PCB unloader magazine; SMT magazine rack 355 x 320 x 563; adjustable PCB magazine; ESD PCB storage rack; heat-resistant magazine rack 120 °C; aluminium magazine rack; 50 slot PCB rack; 10 mm pitch magazine; PCB turnover rack; SMT line board storage
+Long tail: ESD magazine rack for PCB loader and unloader; 535 x 530 x 570 magazine rack; 460 x 400 x 563 PCB magazine; compact 20 slot PCB magazine rack; wide slot magazine rack 15 mm
+Meta description (154 characters):
+ESD SMT PCB magazine racks, 50 slots, 10 mm pitch, buckle width adjustment. 355 to 535 mm sizes, 80 °C or 120 °C. Southern Machinery, Shenzhen.
+
+==================================================================
+11. FAQ
+==================================================================
+Q: Which rack size do I need?
+A: Match the rack to your board and your loader. 355 x 320 x 563 mm takes boards 350 x (50-250) mm; 460 x 400 x 563 mm takes 460 x (50-330) mm; 535 x 460 x 570 mm takes 535 x (50-390) mm; 535 x 530 x 570 mm takes 535 x (50-460) mm. Send us your board size and loader model to confirm.
+
+Q: How many boards does one rack hold?
+A: 50 on the standard racks (10 mm pitch). Compact racks hold 20 or 30; the wide-slot rack holds 25 on a 20 mm pitch.
+
+Q: How is the width adjusted?
+A: On buckle models, open the buckle on the gear track, slide the slot plate to the board width and close the buckle. S6601A uses screw adjustment.
+
+Q: What temperature can the rack take?
+A: Standard slot plates are rated 80 °C, GE models 120 °C. Aluminium versions are for higher temperatures [rating to be confirmed]. 200 °C and 230 °C versions are made to order.
+
+Q: Is the rack ESD-safe?
+A: The slot plates are black static-dissipative polypropylene and the frame is galvanised steel. Surface resistance range [to be confirmed].
+
+Q: Does it arrive assembled?
+A: Racks ship flat as parts to save freight volume and are assembled on site; an assembly guide is supplied.
+
+Q: Can you make a size that is not listed?
+A: Yes - larger racks (630 x 530 x 570 mm), all-aluminium racks, aluminium side plates, black racks, double-column racks and other versions are made to order. Send a drawing or board size.
+
+Q: Will it fit my loader / unloader?
+A: The standard outer sizes are the common loader magazine sizes. Tell us the loader model or the magazine size it takes and we will confirm.
+
+==================================================================
+12. HOW TO ORDER
+==================================================================
+1. Send your PCB size (length x width x thickness), loader / unloader model, boards per rack, highest process temperature and quantity.
+2. We recommend the model code and confirm custom details if needed.
+3. You receive a quotation with price, payment terms and shipping.
+4. Racks ship flat with an assembly guide.
+Contact: info@smthelp.com | WhatsApp +86 136 0256 2576 | www.smthelp.com
+
+==================================================================
+13. NOT-AFFILIATED LINE
+==================================================================
+Any loader, unloader or equipment brand names used in quotations identify compatibility only. Southern Machinery is not affiliated with those brands.
+
+==================================================================
+14. CONTACT
+==================================================================
+Southern Machinery, Shenzhen
+info@smthelp.com | WhatsApp +86 136 0256 2576 | www.smthelp.com

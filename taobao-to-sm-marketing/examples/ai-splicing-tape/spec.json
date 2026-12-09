@@ -1,0 +1,562 @@
+{
+ "meta": {
+  "title": "AI Radial Splicing Tape, 3/5/6-Hole, for Panasonic, Universal and TDK Radial Inserters – Southern Machinery",
+  "subject": "Die-cut adhesive splices that join two taped radial component reels on the original feed-hole pitch, for radial (vertical) auto-insertion machines",
+  "keywords": "AI splicing tape, AI radial splicing tape, radial splice tape, auto insertion splice tape, 3 hole splice tape, 5 hole splice tape, SCT-031000, Panasonic radial inserter, Universal radial insertion, TDK, Southern Machinery",
+  "allow_brands": [
+   "Panasonic",
+   "Panasert",
+   "Universal",
+   "TDK"
+  ]
+ },
+ "title": {
+  "eyebrow": "THT AUTO-INSERTION CONSUMABLES",
+  "name": "AI Radial Splicing Tape",
+  "subtitle": "Die-cut splices that join two radial component tapes on the original feed-hole pitch",
+  "tagline": "SCT series · 3, 5 and 6-hole · Masking or kraft paper · 500 or 1,000 splices per roll",
+  "date": "November 2026",
+  "image": "01-hero-sm.png",
+  "notes": "Sources: smthelp.com SCT product page and SM blog (SM1-SM4), plus 2026 market listings for AI splicing tape (facts.md A-I). Hero photo is SM's own product picture."
+ },
+ "contents": [
+  [
+   "Overview",
+   "What a splice does on a radial inserter"
+  ],
+  [
+   "Reel-change Problems",
+   "What happens without a proper splice"
+  ],
+  [
+   "Features & Benefits",
+   "Die-cut holes, backing, formats"
+  ],
+  [
+   "How to Splice",
+   "Four steps at the reel"
+  ],
+  [
+   "Model Selection",
+   "SCT codes, colour, backing, specifications"
+  ],
+  [
+   "How to Order",
+   "Five details for the right splice"
+  ]
+ ],
+ "slides": [
+  {
+   "type": "overview",
+   "title": "AI Radial Splicing Tape at a Glance",
+   "lead": "A pre-cut adhesive splice on a release liner. It joins the end of one taped radial component reel to the start of the next, so a radial (vertical) auto-insertion machine keeps feeding instead of being re-threaded.",
+   "apps": [
+    [
+     "Reel change",
+     "Joins the running tape to the next reel"
+    ],
+    [
+     "Feed holes stay open",
+     "Enlarged holes match the carrier tape"
+    ],
+    [
+     "Radial components",
+     "Capacitors, inductors and similar parts"
+    ]
+   ],
+   "image": "13-splice-on-tape.jpg",
+   "caption": "Splice on a running radial component tape",
+   "notes": "Use and hole design from SM1/SM2 and listings A, B, D, F, I. Photo from a market listing, cropped (watermark removed)."
+  },
+  {
+   "type": "metrics",
+   "title": "Key Figures",
+   "items": [
+    [
+     "3 · 5 · 6",
+     "Hole formats",
+     "2-hole and custom on request"
+    ],
+    [
+     "500 / 1,000",
+     "Splices per roll",
+     "By code"
+    ],
+    [
+     "12.7 / 15.0",
+     "Feed-hole pitch, mm",
+     "Radial carrier tape"
+    ],
+    [
+     "2 faces",
+     "Precision die-cut",
+     "Front and back"
+    ]
+   ],
+   "footer": "Pitch: confirm with a photo of your tape. Colours: brown, white, beige or black depending on code.",
+   "notes": "Formats: SM1 + listings. Pack: SM1 codes. Pitch 12.7/15.0: SM4 cutter page + listings F, I. Die-cut both faces: SM2, B, D."
+  },
+  {
+   "type": "pains",
+   "title": "What a Reel Change Costs Without a Splice",
+   "lead": "Every reel of radial components runs out. How it is joined to the next one decides whether the inserter keeps running.",
+   "items": [
+    [
+     "Re-threading",
+     "Station stops while the new tape is threaded"
+    ],
+    [
+     "Covered feed holes",
+     "Office tape blocks the sprocket pin"
+    ],
+    [
+     "Slipping joints",
+     "Hand-made joints shift off pitch"
+    ],
+    [
+     "Mis-insertion",
+     "Wrong pitch at the joint, wrong part"
+    ],
+    [
+     "Glue in the machine",
+     "Low-grade adhesive coats guides"
+    ],
+    [
+     "Torn tape",
+     "Weak joints break under feeder pull"
+    ]
+   ],
+   "notes": "Problem framing grounded in listing texts (no residue, high tack, holes recognised by the machine) and SM blog. No efficiency percentage used (hard rule)."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 1 · Die-cut Holes and Liner",
+   "rows": [
+    [
+     [
+      "Die-cut on both faces",
+      "Front and back precision die-cut"
+     ],
+     [
+      "Holes line up with the tape",
+      "Machine recognises the joint"
+     ],
+     [
+      "Next part on pitch",
+      "No mis-insertion at reel change"
+     ]
+    ],
+    [
+     [
+      "Enlarged holes",
+      "Larger than the feed holes"
+     ],
+     [
+      "Sprocket drives through",
+      "Pin finds an open hole"
+     ],
+     [
+      "Joint keeps moving",
+      "Feeder does not stall"
+     ]
+    ],
+    [
+     [
+      "No-touch liner",
+      "Handled by the liner only"
+     ],
+     [
+      "Clean bonding face",
+      "No skin oil or dust"
+     ],
+     [
+      "Every splice holds",
+      "Same tack all shift"
+     ]
+    ]
+   ],
+   "notes": "SM2 and listings B, D, F (die-cut both faces, enlarged holes, liner handling)."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 2 · Backing and Formats",
+   "rows": [
+    [
+     [
+      "Masking paper",
+      "High-viscosity masking adhesive"
+     ],
+     [
+      "Releases without residue",
+      "No glue left on guides"
+     ],
+     [
+      "Less cleaning",
+      "Splice adds no maintenance"
+     ]
+    ],
+    [
+     [
+      "Kraft paper",
+      "Film-coated, smooth surface"
+     ],
+     [
+      "Low-friction face",
+      "Slides through the tape path"
+     ],
+     [
+      "Choice per machine",
+      "For guides that prefer it"
+     ]
+    ],
+    [
+     [
+      "3, 5 and 6-hole",
+      "500 or 1,000 per roll"
+     ],
+     [
+      "More holes, more bond area",
+      "Longer splice carries more load"
+     ],
+     [
+      "One supplier",
+      "Small and heavy radial parts"
+     ]
+    ]
+   ],
+   "notes": "SM1 (masking high-viscosity, kraft film-coated) and listings A, C, D, F, G. Adhesive chemistry not stated (conflict synthetic rubber vs EVA+PET)."
+  },
+  {
+   "type": "gallery",
+   "title": "Splice Formats",
+   "items": [
+    {
+     "image": "02-sm-detail.jpg",
+     "head": "3-hole and 5-hole",
+     "body": [
+      "Standard SCT codes",
+      "Masking or kraft paper"
+     ]
+    },
+    {
+     "image": "10-6hole-roll.jpg",
+     "head": "6-hole",
+     "body": [
+      "Oval holes",
+      "Longer joint"
+     ]
+    },
+    {
+     "image": "12-multi-hole-roll.jpg",
+     "head": "Multi-row rolls",
+     "body": [
+      "Splices side by side",
+      "Pick one, peel, apply"
+     ]
+    },
+    {
+     "image": "19-black.jpg",
+     "head": "Black version",
+     "body": [
+      "3-hole format",
+      "Material on request"
+     ]
+    }
+   ],
+   "imgh": 2.6,
+   "notes": "02 is SM's own photo. Others from market listings, cropped; watermarks removed. Black: anti-static vs black PET conflict, so no ESD claim."
+  },
+  {
+   "type": "process",
+   "title": "How to Splice",
+   "lead": "Splice at the reel or the feeder input, never inside a running machine.",
+   "steps": [
+    [
+     "Place",
+     "Running tape end on the locating holes"
+    ],
+    [
+     "Butt",
+     "New tape start on the same holes"
+    ],
+    [
+     "Fold",
+     "Splice over the other face"
+    ],
+    [
+     "Press",
+     "Feed holes open, tape continuous"
+    ]
+   ],
+   "per_row": 4,
+   "images": [
+    [
+     "14-splice-steps.jpg",
+     "Four steps on a radial tape"
+    ],
+    [
+     "15-strip-hand.jpg",
+     "Splices on the liner"
+    ],
+    [
+     "13-splice-on-tape.jpg",
+     "Joint ready to run"
+    ]
+   ],
+   "notes": "Steps from listings A, F, I operation images. Photos from listings, cropped."
+  },
+  {
+   "type": "table",
+   "title": "Model Selection Guide",
+   "columns": [
+    "SM code",
+    "Name",
+    "Description (backing)",
+    "Per roll"
+   ],
+   "widths": [
+    1.9,
+    3.6,
+    3.4,
+    1.5
+   ],
+   "rows": [
+    [
+     "SCT-031000",
+     "AI 3-hole splice tape, brown",
+     "Masking paper",
+     "1,000"
+    ],
+    [
+     "SCT-030500",
+     "AI 3-hole splice tape *",
+     "Kraft paper",
+     "500"
+    ],
+    [
+     "SCT-051000",
+     "AI 5-hole splice tape, brown",
+     "Masking paper",
+     "1,000"
+    ],
+    [
+     "SCT-050500",
+     "AI 5-hole splice tape *",
+     "Kraft paper",
+     "500"
+    ],
+    [
+     "SCT-061000 **",
+     "AI 6-hole splice tape *",
+     "Masking or kraft; oval or round holes",
+     "1,000"
+    ],
+    [
+     "SCT-060500 **",
+     "AI 6-hole splice tape *",
+     "Masking or kraft paper",
+     "500"
+    ],
+    [
+     "SCT-021000 **",
+     "AI 2-hole splice tape *",
+     "Masking paper",
+     "1,000"
+    ],
+    [
+     "On request",
+     "AI 3-hole splice tape, black",
+     "Material on request",
+     "1,000"
+    ],
+    [
+     "Custom",
+     "Single-hole or your pattern",
+     "By drawing or sample",
+     "Per order"
+    ]
+   ],
+   "footer": "Colour is the tape colour (brown, white, beige or black), not the material. * Colour to be confirmed. ** Code to be confirmed.",
+   "notes": "Codes: smthelp.com SCT page + Jason 2026-11-20 pattern SCT-<holes><pcs>. Brown for SCT-031000/051000 from Jason. Other colours [to be confirmed]. 6-hole/2-hole codes derived, to be confirmed."
+  },
+  {
+   "type": "specs",
+   "title": "Specifications",
+   "rows": [
+    [
+     "Product",
+     "AI radial splicing tape (pre-cut splices on a release liner)"
+    ],
+    [
+     "Application",
+     "Radial (vertical) auto-insertion machines"
+    ],
+    [
+     "Components",
+     "Taped radial parts: capacitors, inductors and similar"
+    ],
+    [
+     "Carrier tape",
+     "12.7 mm and 15.0 mm feed-hole pitch"
+    ],
+    [
+     "Hole formats",
+     "3, 5, 6-hole; 2-hole, single-hole and custom on request"
+    ],
+    [
+     "Backing",
+     "Masking (crepe) paper or film-coated kraft paper"
+    ],
+    [
+     "Colour",
+     "Brown, white, beige or black, by code"
+    ],
+    [
+     "Adhesive",
+     "High-viscosity, high-tack; masking version no residue"
+    ],
+    [
+     "Converting",
+     "Precision die-cut front and back, enlarged holes"
+    ],
+    [
+     "Pack",
+     "500 or 1,000 splices per roll, by carton"
+    ]
+   ],
+   "notes": "3-hole splice size not shown: 42x22 mm (B, F) vs 42x36 mm (SM blog), to be confirmed. Adhesive type to be confirmed. Horizontal (axial) version to be confirmed - not shown."
+  },
+  {
+   "type": "brands",
+   "title": "Compatible Radial Inserters",
+   "lead": "Fits radial inserters running taped radial parts; we confirm from a photo of your tape. Brand names show compatibility only; SM is not affiliated.",
+   "image": "20-rack.jpg",
+   "items": [
+    [
+     "Panasonic (Panasert)",
+     "Radial auto-insertion machines"
+    ],
+    [
+     "Universal Instruments",
+     "Radial insertion machines"
+    ],
+    [
+     "TDK",
+     "Radial insertion machines"
+    ],
+    [
+     "China-made AI",
+     "Radial inserters on 12.7 / 15.0 mm tape"
+    ]
+   ],
+   "notes": "Brands from SM2 and listing A. Two further Chinese brands appear in one listing only - not used."
+  },
+  {
+   "type": "gallery",
+   "title": "Rolls, Sheets and Packing",
+   "items": [
+    {
+     "image": "03-sm-rolls.jpg",
+     "head": "Splices on rolls",
+     "body": [
+      "500 or 1,000 per roll",
+      "Liner-held"
+     ]
+    },
+    {
+     "image": "11-5hole-roll.jpg",
+     "head": "5-hole rolls",
+     "body": [
+      "Two splices per row",
+      "Even die-cut"
+     ]
+    },
+    {
+     "image": "17-sheets.jpg",
+     "head": "Sheets",
+     "body": [
+      "Format on request",
+      "For manual splicing"
+     ]
+    },
+    {
+     "image": "18-pack.jpg",
+     "head": "Sealed packing",
+     "body": [
+      "Rolls bagged",
+      "Packed by carton"
+     ]
+    }
+   ],
+   "imgh": 2.6,
+   "notes": "03 SM's own photo; others from listings, cropped. Sheets format to be confirmed (listing I only)."
+  },
+  {
+   "type": "process",
+   "title": "How to Order the Right Splice",
+   "lead": "Five details let us match your tape. A close-up photo with a ruler settles the hole pattern.",
+   "steps": [
+    [
+     "Tape photo",
+     "Close-up with a ruler"
+    ],
+    [
+     "Pitch",
+     "12.7 or 15.0 mm, hole pattern"
+    ],
+    [
+     "Machine",
+     "Inserter brand and model"
+    ],
+    [
+     "Backing",
+     "Masking or kraft, colour"
+    ],
+    [
+     "Volume",
+     "Splices per month"
+    ]
+   ],
+   "per_row": 5,
+   "images": [
+    [
+     "01-hero-sm.png",
+     "SCT rolls"
+    ],
+    [
+     "10-6hole-roll.jpg",
+     "6-hole"
+    ],
+    [
+     "19-black.jpg",
+     "Black version"
+    ]
+   ],
+   "notes": "Order checklist written for SM; no lead time or price stated (hard rule)."
+  },
+  {
+   "type": "summary",
+   "title": "Summary",
+   "lead": "Splice the next reel and keep inserting: die-cut splices matched to the radial tape you run.",
+   "items": [
+    [
+     "Feed holes stay open",
+     "Die-cut both faces, enlarged holes"
+    ],
+    [
+     "Clean joint",
+     "Masking paper leaves no residue"
+    ],
+    [
+     "Format for every part",
+     "3, 5, 6-hole, 500 or 1,000 per roll"
+    ],
+    [
+     "Matched to your tape",
+     "Custom patterns from drawing or sample"
+    ]
+   ],
+   "cta": "Send a photo of your tape: info@smthelp.com · WhatsApp +86 136 0256 2576"
+  }
+ ]
+}

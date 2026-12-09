@@ -1,0 +1,13 @@
+{"format":"vertical","product_label":"SM SMT PCB Magazine Rack","voice":"en-US-AndrewNeural",
+ "outro":{"title":"PCB Magazine Rack","subtitle":"ESD · Southern Machinery","image":"assets/03-rack-355x320x563-studio.jpg"},
+ "scenes":[
+ {"id":"v1","kind":"still","media":["assets/11-rack-loaded-with-pcbs.jpg"],"box":"v","kicker":"ESD PCB MAGAZINE RACK","head":"Every board in\nits own slot.",
+  "vo":[["Every board in its own slot: an E S D magazine rack for your loader and unloader.","Every board in its own slot - an ESD magazine rack for loader and unloader."]]},
+ {"id":"v2","kind":"clip","clips":[{"src":"video-src/c-slots-a.mp4","a":0,"b":1.9},{"src":"video-src/c-slots-b.mp4","a":0,"b":2.6}],"box":"v","kicker":"50 SLOTS · 10 MM PITCH","head":"ESD PP\nslot plates",
+  "vo":[["Fifty slots on a ten millimetre pitch, with static-dissipative slot plates.","50 slots, 10 mm pitch, static-dissipative slot plates."]]},
+ {"id":"v3","kind":"still","media":["assets/12-gear-track-width-adjust-detail.jpg"],"box":"v","focus":[0.4,0.5],"kicker":"GEAR-TRACK BUCKLE","head":"Set the width\nwithout tools",
+  "vo":[["A gear-track buckle sets the width without tools.","A gear-track buckle sets the width without tools."]]},
+ {"id":"v4","kind":"still","media":["assets/06-rack-460x400x563-dims.jpg"],"box":"v","kicker":"355 TO 535 MM","head":"80 °C or 120 °C",
+  "vo":[["Five sizes, up to five thirty-five millimetres. Eighty or one hundred and twenty degrees.","Five sizes up to 535 mm. 80 °C or 120 °C."]]},
+ {"id":"v5","kind":"outro","vo":[["Southern Machinery magazine racks.","Southern Machinery magazine racks."]]}
+ ]}

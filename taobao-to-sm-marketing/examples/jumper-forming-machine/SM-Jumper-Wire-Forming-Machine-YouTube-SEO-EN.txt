@@ -1,0 +1,54 @@
+=== PROMO (16:9) ===
+Title options:
+1. Scrap-Free Jumper Wire Forming Machine SM-500 + SM-506 Special-Shape Wire Former | Southern Machinery
+2. Coil In, Jumpers Out: Automatic PCB Jumper Forming Machine, Up to 7,200 pcs/h
+3. How to Make U-Shaped PCB Jumpers from Coil - SM-500 Jumper Former and SM-506 Wire Former
+
+Description:
+Load a coil of tinned copper wire, set the span and press start: the Southern Machinery SM-500 feeds, cuts, forms and unloads finished U-shaped PCB jumpers on its own. For bent wire parts in many shapes, the SM-506 adds PLC control, a touch screen and a stepper-motor wire feed.
+
+SM-500 scrap-free jumper forming machine
+• Automatic wire feeding, cutting, forming and unloading - no operator needed once it is set
+• Scrap-free cutting: each jumper is cut straight from the coil, up to 100% wire utilisation (SM catalogue figure)
+• Wire diameter 0.5-0.8 mm (one die set per wire diameter), span 5-30 mm adjustable, lead lengths set per job
+• Up to 7,200 pcs/h (depends on span and shape)
+• Full mechanical drive with shaft-driven cutting and forming dies, Japan SKD11 tool steel
+• Built-in counter, start / stop switches, wire guide groove
+• Bench-top footprint 320 x 300 mm, 220 VAC 50/60 Hz, no compressed air needed
+• K-bend (offset bend) version made to your drawing
+
+SM-506 wire special-shape forming machine
+• PLC control and touch-screen operation; stepper-motor wire feed, feed length set on the screen
+• Multi-group die combination forms U, L, Z, zigzag and multi-bend wire parts
+• Wire 0.5-1.2 mm, 3,600 pcs/h (depends on shape), 220 VAC 50 Hz, 120 W, compressed air required
+
+Made to order (quoted per project): large-wire jumper formers (0.8-1.6 mm), heavy-duty wire benders (1.5-2.0 mm), compact and quick-adjust formers, straight-cut jumper formers, and the SM-505 jumper sleeving forming machine (wire and Teflon sleeve 1.2 / 1.5 / 2.0 mm in one cycle).
+
+Some clips in the "custom versions" and "sleeving" chapters show made-to-order machine types, not the SM-500.
+
+To get a recommendation, send your wire diameter and wire type, the jumper drawing (span and lead lengths), the quantity you need per day, and a sample for special shapes.
+Email: info@smthelp.com
+WhatsApp: +86 136 0256 2576 (https://api.whatsapp.com/send?phone=+8613602562576)
+Website: https://www.smthelp.com
+
+Chapters:
+0:00 Coil in, jumpers out - scrap-free cutting
+0:17 Adjustable sizes and full mechanical drive
+0:32 SM-500 specs and K-bend version
+0:44 SM-506 special-shape wire former
+1:03 Custom versions and sleeving version
+1:18 How to order and contact
+
+Tags:
+jumper wire forming machine, jumper forming machine, scrap-free jumper forming machine, PCB jumper wire machine, U-shaped jumper machine, tinned copper wire jumper machine, wire link forming machine, automatic jumper cutting and forming machine, jumper bending machine, K-bend jumper machine, wire special-shape forming machine, wire bending machine for electronics, jumper sleeving machine, THT lead forming equipment, SM-500, SM-506, Southern Machinery, SMThelp
+
+Hashtags: #THT #PCBAssembly #JumperWire #ElectronicsManufacturing #LeadForming
+
+Contact: info@smthelp.com · WhatsApp +86 136 0256 2576 · www.smthelp.com
+
+=== SHORTS (9:16) ===
+Title: Coil in, PCB jumpers out - scrap-free jumper forming machine #Shorts
+Description:
+SM-500 scrap-free jumper forming machine: tinned copper wire coil to U-shaped PCB jumpers, 0.5-0.8 mm wire, span 5-30 mm, up to 7,200 pcs/h, no offcut between parts. SM-506 for special shapes (PLC + touch screen). Southern Machinery · info@smthelp.com · WhatsApp +86 136 0256 2576 · www.smthelp.com
+#THT #PCBA #JumperWire #Shorts
+Tags: jumper wire forming machine, PCB jumper machine, scrap-free jumper forming machine, U-shaped jumper machine, SM-500, SM-506, Southern Machinery

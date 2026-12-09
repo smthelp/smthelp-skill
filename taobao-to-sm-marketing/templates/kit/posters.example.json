@@ -1,0 +1,15 @@
+{"copy": "out/copy/{SLUG}-Marketing-Copy-EN.txt",
+ "formats": ["social", "story", "a4"],
+ "posters": [
+  {"id": "main",
+   "product_label": "<product line exactly as in the copy title>",
+   "kicker": "<short title from section 1>",
+   "headline": "<Tagline from section 2>",
+   "sub": "<Headline sentence from section 2>",
+   "images": ["assets/<hero photo>.jpg"],
+   "chips": [],
+   "metrics": [{"v": "<value as in the copy>", "l": "<label as in the copy>"}],
+   "benefits": ["<FAB feature sentence>", "<FAB advantage sentence>"],
+   "cta": "<request line from the LinkedIn / EDM text>",
+   "footnote": "<qualifier, e.g. (SM catalogue figure)>"}
+ ]}

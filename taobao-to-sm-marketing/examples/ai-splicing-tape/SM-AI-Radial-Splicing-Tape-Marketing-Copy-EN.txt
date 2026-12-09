@@ -1,0 +1,221 @@
+SOUTHERN MACHINERY - AI RADIAL SPLICING TAPE
+English marketing copy pack, draft v1 (2026-11-20)
+All figures from the kit fact table. Items marked [to be confirmed] wait for Jason before publishing.
+
+==================================================================
+1. PRODUCT TITLES
+==================================================================
+Main title:
+Smart EMS SCT-Series AI Radial Splicing Tape - 3, 5 and 6-Hole, Masking or Kraft Paper
+
+Short title (catalog / table row):
+SCT AI Radial Splicing Tape
+
+Variant titles:
+- SCT-031000 AI 3-hole splice tape, brown - masking paper, 1,000 pcs/roll
+- SCT-030500 AI 3-hole splice tape, [colour to be confirmed] - kraft paper, 500 pcs/roll
+- SCT-051000 AI 5-hole splice tape, brown - masking paper, 1,000 pcs/roll
+- SCT-050500 AI 5-hole splice tape, [colour to be confirmed] - kraft paper, 500 pcs/roll
+- SCT-061000 AI 6-hole splice tape, [colour to be confirmed] - 1,000 pcs/roll [code to be confirmed]
+- SCT-021000 AI 2-hole splice tape, [colour to be confirmed] - masking paper, 1,000 pcs/roll [code to be confirmed]
+- AI Splicing Tape for Horizontal (Axial) Insertion Machines - format [to be confirmed]
+
+SEO title (56 characters):
+AI Radial Splicing Tape, 3/5/6-Hole | Southern Machinery
+
+==================================================================
+2. SHORT PITCH
+==================================================================
+Tagline (7 words):
+Splice the next reel. Keep inserting.
+
+Headline:
+Die-cut 3, 5 and 6-hole splices that join two radial component tapes on the original feed-hole pitch.
+
+Subhead:
+Set both tape ends on the locating holes, fold the splice over and the inserter drives straight through the joint - masking paper for clean release, kraft paper for a smooth, low-friction face.
+
+One-paragraph answer (quotable, 74 words):
+AI Radial Splicing Tape from Southern Machinery (Shenzhen, since 2011) is a pre-cut adhesive splice on a release liner that joins the end of one taped-component reel to the start of the next on radial (vertical) auto-insertion machines. Each splice is die-cut on both faces with enlarged holes that match the carrier tape's feed holes, so the sprocket drives through the joint. It comes in 3, 5 and 6-hole formats, on masking or kraft paper.
+
+==================================================================
+3. FAB BULLETS (Feature -> Advantage -> Benefit)
+==================================================================
+1. Die-cut on both faces, enlarged holes
+   Feature: Front and back of every splice are precision die-cut; the holes are enlarged.
+   Advantage: The splice holes line up with the feed holes of both tape ends, and the machine recognises the joint.
+   Benefit: The next component arrives on pitch, so the reel change does not turn into a mis-insertion.
+
+2. Masking paper backing
+   Feature: High-viscosity masking adhesive with durable tack.
+   Advantage: Holds through the feeder pull and releases without adhesive residue.
+   Benefit: No glue build-up on guides and sprockets, so the splice does not create cleaning work.
+
+3. Kraft paper backing
+   Feature: High-viscosity kraft paper with a film-coated surface.
+   Advantage: The smooth face slides through the tape path of the inserter.
+   Benefit: A choice for machines whose guides prefer a low-friction splice.
+
+4. No-touch liner
+   Feature: The splice is handled by its liner; fingers never touch the adhesive face.
+   Advantage: No skin oil or dust on the bonding surface.
+   Benefit: The hundredth splice of the shift holds like the first.
+
+5. 3, 5 and 6-hole formats
+   Feature: 3-hole and 5-hole standard; 6-hole (oval or full-round holes) and 2-hole formats; 500 or 1,000 splices per roll.
+   Advantage: Longer splices bridge more feed holes and carry the load over more adhesive area.
+   Benefit: One supplier covers small and heavy radial parts on the same line.
+
+6. Made to your pattern
+   Feature: Single-hole and other die-cut patterns made from your drawing or tape sample.
+   Advantage: The splice is matched to the carrier tape you actually run.
+   Benefit: Older or unusual tapes get a proper splice instead of a hand-cut joint.
+
+==================================================================
+4. SPECIFICATION AND SELECTION TABLE
+==================================================================
+Specification
+| Item | Value | Note |
+| Application | Splicing taped radial components (capacitors, inductors and similar) on radial (vertical) auto-insertion machines | Horizontal (axial) machine version [to be confirmed] |
+| Compatible machines | Panasonic (Panasert), Universal Instruments, TDK and China-made radial inserters | Compatibility only, see note |
+| Carrier tape | 12.7 mm and 15.0 mm feed-hole pitch | Confirm with a photo of your tape |
+| Hole formats | 3-hole, 5-hole (standard); 6-hole oval or full-round, 2-hole; single-hole and custom on request | |
+| Backing | Masking (crepe) paper or kraft paper | Material per code as listed |
+| Colour | Brown, white, beige or black (colour only, not material) | Colour per code [to be confirmed] except SCT-031000 / SCT-051000 brown |
+| Adhesive | High-viscosity, high-tack; masking version leaves no residue | Adhesive type [to be confirmed] |
+| Converting | Precision die-cut on front and back faces, enlarged holes | |
+| Handling | Liner-held; fingers do not touch the adhesive face | |
+| Splice size, 3-hole | [to be confirmed] - drawing sent with the quotation | |
+| Pack | 500 or 1,000 splices per roll; packed by carton | |
+
+Selection
+| Code | Name | Description (backing) | Splices per roll |
+|---|---|---|---|
+| SCT-031000 | AI 3-hole splice tape, brown | Masking paper | 1,000 |
+| SCT-030500 | AI 3-hole splice tape, [colour to be confirmed] | Kraft paper | 500 |
+| SCT-051000 | AI 5-hole splice tape, brown | Masking paper | 1,000 |
+| SCT-050500 | AI 5-hole splice tape, [colour to be confirmed] | Kraft paper | 500 |
+| SCT-061000 [to be confirmed] | AI 6-hole splice tape, [colour to be confirmed] | Masking or kraft paper; oval or full-round holes | 1,000 |
+| SCT-060500 [to be confirmed] | AI 6-hole splice tape, [colour to be confirmed] | Masking or kraft paper | 500 |
+| SCT-021000 [to be confirmed] | AI 2-hole splice tape, [colour to be confirmed] | Masking paper | 1,000 |
+| On request | AI 3-hole / 5-hole splice tape, other pack size | Masking 500 or kraft 1,000 | 500 / 1,000 |
+| On request | AI 3-hole splice tape, black | Material [to be confirmed] | 1,000 |
+| Custom | Single-hole or your pattern | By drawing or sample | Per order |
+Colour options: brown, white, beige, black - colour is the tape colour only, not the backing material.
+
+Which splice for which job
+- Small radial parts (ceramic, film and small electrolytic capacitors): start with 3-hole masking paper.
+- Heavier parts or long tape paths (larger electrolytics, inductors): 5-hole or 6-hole.
+- Guides that drag or a feeder that prefers a smooth face: kraft paper.
+- Unusual hole pattern: send a tape sample; we confirm the drawing first.
+
+Note: Panasonic, Panasert, Universal Instruments and TDK are named to show compatibility only. Southern Machinery is not affiliated with these companies.
+
+==================================================================
+5. WEBSITE DESCRIPTION
+==================================================================
+H1: AI Radial Splicing Tape - keep the radial inserter feeding through a reel change
+
+Summary:
+AI Radial Splicing Tape from Southern Machinery joins the end of one taped radial component reel to the start of the next, so a radial auto-insertion machine keeps feeding instead of being re-threaded. Each splice is die-cut on both faces with enlarged holes that match the carrier tape's feed holes. Choose 3, 5 or 6-hole, on masking paper (no residue) or kraft paper (film-coated, smooth face), 500 or 1,000 splices per roll.
+
+The shop-floor problem
+- Re-threading costs minutes at every reel change. Without a splice the operator stops the station, threads the new tape through the feeder and indexes it to the first component - on every feeder, every shift.
+- Office tape does not survive the sprocket. It covers the feed holes, the pin has nothing to drive, and the joint slips or tears where nobody is watching.
+- Low-grade glue ends up in the machine. Adhesive that creeps from the joint coats guides and sprockets, and the consumable starts creating maintenance work.
+
+How a splice is made
+1. Place the end of the running tape on the splice, feed holes on the locating holes.
+2. Butt the start of the new tape against it on the same holes.
+3. Fold the splice over the other face of the tape and press.
+4. Done - one continuous tape the sprocket drives straight through.
+Splice at the reel or the feeder input, never inside a running machine.
+
+Before you order, please send
+1. A close-up photo of your taped component, with a ruler
+2. Tape feed-hole pitch (12.7 mm or 15.0 mm) and hole pattern
+3. Machine or feeder brand and model
+4. Backing you prefer (masking or kraft paper) and splices per roll
+5. Approximate splices used per month
+
+FAQ
+Q: What is AI radial splicing tape used for?
+A: It joins the end of one reel of taped radial components to the start of the next, so a radial auto-insertion machine keeps feeding without being re-threaded. The splice holes match the tape's feed holes, so the feeder drives through the joint.
+
+Q: 3-hole, 5-hole or 6-hole?
+A: Start with 3-hole for small, light radial parts. Use 5-hole or 6-hole for heavier parts or long tape paths, because a longer splice bridges more feed holes and carries the load over more adhesive area.
+
+Q: Masking paper or kraft paper?
+A: Masking paper holds with a high-viscosity masking adhesive and leaves no residue. Kraft paper is also high-viscosity, with a film-coated, smooth surface that slides through the tape path. If unsure, trial both on the same feeder.
+
+Q: Which machines does it fit?
+A: Radial (vertical) inserters such as Panasonic (Panasert), Universal Instruments, TDK and China-made AI machines. We confirm the fit from a photo or sample of your tape before you order.
+
+Q: Do you have splices for horizontal (axial) insertion machines?
+A: Yes, a horizontal-machine version and 5-hole sheets are available on request. Send a photo of your axial tape and we confirm the format. [to be confirmed]
+
+Q: How many splices per roll?
+A: 500 or 1,000 per roll depending on the code: SCT-031000 and SCT-051000 (masking) 1,000 per roll, SCT-030500 and SCT-050500 (kraft) 500 per roll. Rolls are packed by carton.
+
+Q: Can you make a special pattern?
+A: Yes. Single-hole and other die-cut patterns are made from your drawing or tape sample; we send the drawing for approval first.
+
+Q: What does it cost and when can it ship?
+A: Price and delivery are quoted per order. Send the facts listed above and we reply with the matching code and a written quotation.
+
+Contact
+smthelp.com · info@smthelp.com · WhatsApp +86 136 0256 2576
+
+==================================================================
+6. LINKEDIN POST (about 170 words)
+==================================================================
+The radial inserter rarely stops because of a difficult part. It stops because a reel ran out.
+
+When the last capacitor on the tape is gone, someone has to thread the next reel through the feeder and index it to the first component. On a busy line that happens on every feeder, every shift.
+
+A die-cut splice turns that stop into a short job at the reel:
+• Holes die-cut on both faces line up with the tape's feed holes, so the sprocket drives straight through the joint
+• Masking paper releases without residue; film-coated kraft paper gives a smooth, low-friction face
+• 3, 5 and 6-hole formats, 500 or 1,000 splices per roll, custom patterns from your tape sample
+
+Southern Machinery's SCT AI Radial Splicing Tape is made for radial (vertical) auto-insertion machines running 12.7 mm and 15.0 mm carrier tape.
+
+Send a close-up photo of your taped component and your machine model to info@smthelp.com or WhatsApp +86 136 0256 2576 - we match the splice and send the drawing.
+
+#THT #AutoInsertion #PCBAssembly #EMS #SMT
+
+==================================================================
+7. EDM PARAGRAPH
+==================================================================
+Subject: Keep your radial inserter feeding through every reel change
+Preview text: 3, 5 and 6-hole AI splicing tape, masking or kraft paper, matched to your tape.
+
+Body (about 105 words):
+Every radial reel runs out at an awkward moment. Southern Machinery's SCT AI Radial Splicing Tape joins the end of the running tape to the start of the next one, so the feeder drives through the joint instead of waiting for re-threading. Each splice is die-cut on both faces with enlarged holes that match the carrier tape's feed holes. Choose 3, 5 or 6-hole, masking paper that leaves no residue or film-coated kraft paper with a smooth face, on rolls of 500 or 1,000. Send us a photo of your taped component and your machine model, and we reply with the matching code and a drawing.
+
+Button: Send my tape photo
+
+==================================================================
+8. WHATSAPP BLURB (54 words)
+==================================================================
+Hello, this is Southern Machinery. Our SCT AI Radial Splicing Tape joins two radial component tapes on the original feed-hole pitch, so the inserter keeps feeding through a reel change. 3, 5 or 6-hole, masking or kraft paper, 500 or 1,000 per roll. Which machine are you running - could you send a photo of the tape?
+
+==================================================================
+9. SEO KEYWORDS
+==================================================================
+Primary: AI radial splicing tape
+Secondary: AI splicing tape, auto insertion splice tape, radial splice tape, 3 hole splice tape, 5 hole splice tape, 6 hole splice tape, radial insertion machine consumables, THT splicing tape
+Long-tail: 3 hole AI splice tape masking paper, 5 hole AI splice tape kraft paper, splice tape for radial auto insertion machine, splicing tape for Panasonic radial inserter, splicing tape for Universal radial insertion machine, 12.7 mm radial tape splice, 15.0 mm radial carrier tape splice, how to splice radial component tape, masking vs kraft paper splice tape
+URL slug / file name: ai-radial-splicing-tape-3-5-6-hole-masking-kraft-southern-machinery
+Meta description (173 characters): AI radial splicing tape for vertical auto-insertion machines: 3, 5 and 6-hole splices, die-cut both faces, masking or kraft paper, 500 or 1,000 per roll. Southern Machinery.
+
+==================================================================
+10. NOT-AFFILIATED LINE
+==================================================================
+Panasonic, Panasert, Universal Instruments and TDK are named to show compatibility only. Southern Machinery is not affiliated with these companies.
+
+==================================================================
+11. CONTACT
+==================================================================
+www.smthelp.com · info@smthelp.com · WhatsApp +86 136 0256 2576
+Shenzhen Southern Machinery Sales and Service Co., Ltd. - SMT and THT equipment, spare parts and consumables since 2011, Xixiang, Bao'an, Shenzhen.

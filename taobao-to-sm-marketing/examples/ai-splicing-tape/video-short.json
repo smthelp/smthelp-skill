@@ -1,0 +1,13 @@
+{"format":"vertical","product_label":"SM AI Radial Splicing Tape","voice":"en-US-AndrewNeural",
+ "outro":{"title":"AI Splicing Tape","subtitle":"Southern Machinery","image":"assets/03-sm-rolls.jpg"},
+ "scenes":[
+ {"id":"v1","kind":"still","media":["assets/13-splice-on-tape.jpg"],"box":"v","kicker":"RADIAL AUTO-INSERTION","head":"Reel ran out?\nSplice it.",
+  "vo":[["Radial reel ran out? Splice it, don't re-thread it.","Radial reel ran out? Splice it, don't re-thread it."]]},
+ {"id":"v2","kind":"clip","clips":[{"src":"video-src/c-diecut.mp4","a":0,"b":5.3}],"box":"v","kicker":"DIE-CUT BOTH FACES","head":"Holes match\nthe feed holes",
+  "vo":[["Die-cut holes match the feed holes, so the feeder drives straight through.","Die-cut holes match the feed holes - the feeder drives straight through."]]},
+ {"id":"v3","kind":"clip","clips":[{"src":"video-src/c-rolls-holes.mp4","a":0,"b":2.7}],"box":"v","kicker":"3 · 5 · 6 HOLES","head":"Masking or\nkraft paper",
+  "vo":[["Three, five or six holes, on masking or kraft paper.","3, 5 or 6 holes, masking or kraft paper."]]},
+ {"id":"v4","kind":"still","media":["assets/20-rack.jpg"],"box":"v","kicker":"COMPATIBLE · NOT AFFILIATED","head":"Panasonic · Universal\nTDK · China-made",
+  "vo":[["For Panasonic, Universal, T D K and China-made radial inserters.","For Panasonic, Universal, TDK and China-made radial inserters."]]},
+ {"id":"v5","kind":"outro","vo":[["Southern Machinery A I splicing tape.","Southern Machinery AI Splicing Tape."]]}
+ ]}

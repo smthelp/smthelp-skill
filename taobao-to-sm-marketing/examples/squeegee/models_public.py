@@ -1,0 +1,35 @@
+# Public SKU list (printer brand / fit text kept as compatibility identifier; not affiliated).
+# The kit's models.py also held price basis and listing ids - removed for the public example (v2.0.0).
+GROUPS = {'A': 'Squeegee assemblies (holder + blade, per printer brand)', 'B': 'Blades and spares', 'C': 'Squeegee storage'}
+ROWS = [
+ {'group': 'A', 'brand': 'DEK', 'fit': 'DEK', 'name_en': 'Metal squeegee assembly', 'spec': 'Aluminium holder + stainless blade, fixed end dams; 150-750 mm', 'status': 'listed'},
+ {'group': 'A', 'brand': 'DEK', 'fit': 'DEK', 'name_en': 'Glue (adhesive) squeegee assembly', 'spec': 'Holder + rubber blade for red glue printing', 'status': 'listed'},
+ {'group': 'A', 'brand': 'MPM', 'fit': 'MPM UP2000', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'MPM', 'fit': 'MPM 125 / Momentum', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'GKG', 'fit': 'GKG (G2 / G3 / G5 / GSE)', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade, fixed or elastic end dams', 'status': 'listed'},
+ {'group': 'A', 'brand': 'GKG / Desen', 'fit': 'GKG / Desen', 'name_en': 'Glue (adhesive) squeegee assembly', 'spec': 'Holder + rubber blade for red glue', 'status': 'listed'},
+ {'group': 'A', 'brand': 'GKG / Desen / DEK', 'fit': 'GKG / Desen / DEK', 'name_en': 'Paste-saving squeegee (elastic end dams)', 'spec': 'Elastic end dams keep paste inside the print area', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Desen', 'fit': 'Desen', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Hetian Gude', 'fit': 'Hetian Gude', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Zhengshi', 'fit': 'Zhengshi (L8 / L12 / L15)', 'name_en': 'Metal squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Panasonic', 'fit': 'Panasonic SP28 / SP60', 'name_en': 'Squeegee assembly', 'spec': 'Holder + blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Panasonic', 'fit': 'Panasonic SP18 / SPG / SPD', 'name_en': 'Squeegee assembly', 'spec': 'Holder + blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Yamaha', 'fit': 'Yamaha YGP / YCP / YSP', 'name_en': 'Squeegee assembly', 'spec': 'Holder + blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Yamaha', 'fit': 'Yamaha YVP', 'name_en': 'Squeegee assembly', 'spec': 'Holder + blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'EKRA', 'fit': 'EKRA', 'name_en': 'Squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'EKRA', 'fit': 'EKRA (new type)', 'name_en': 'Squeegee assembly', 'spec': 'Holder + stainless blade', 'status': 'listed'},
+ {'group': 'A', 'brand': 'Nitto', 'fit': 'Nitto (semi / fully automatic)', 'name_en': 'Squeegee assembly', 'spec': 'Holder + blade; holder height per printer', 'status': 'listed'},
+ {'group': 'B', 'brand': 'GKG / DEK / MPM / Desen', 'fit': 'Universal', 'name_en': 'Stainless steel blade', 'spec': '0.3 mm standard; 0.2 / 0.25 / 0.4 / 0.5 mm on request', 'status': 'listed'},
+ {'group': 'B', 'brand': 'MPM', 'fit': 'MPM 125 / Momentum', 'name_en': 'Stainless steel blade', 'spec': 'Replacement blade', 'status': 'listed'},
+ {'group': 'B', 'brand': 'MPM', 'fit': 'MPM UP2000', 'name_en': 'Stainless steel blade', 'spec': 'Replacement blade', 'status': 'listed'},
+ {'group': 'B', 'brand': 'EKRA', 'fit': 'EKRA', 'name_en': 'Stainless steel blade', 'spec': 'Replacement blade', 'status': 'listed'},
+ {'group': 'B', 'brand': 'Panasonic', 'fit': 'Panasonic SP18 / SP28', 'name_en': 'Blade', 'spec': 'Replacement blade', 'status': 'listed'},
+ {'group': 'B', 'brand': 'Universal', 'fit': 'Universal', 'name_en': 'Rubber glue blade, bevel edge', 'spec': 'For glue / adhesive printing', 'status': 'listed'},
+ {'group': 'B', 'brand': 'Universal', 'fit': 'Universal', 'name_en': 'Rubber glue blade, flat edge', 'spec': 'For glue / adhesive printing', 'status': 'listed'},
+ {'group': 'B', 'brand': 'Universal', 'fit': 'Universal', 'name_en': 'Rubber glue blade, pointed edge', 'spec': 'For glue / adhesive printing', 'status': 'listed'},
+ {'group': 'B', 'brand': 'Universal', 'fit': 'Universal', 'name_en': 'M5 holder screw / nut', 'spec': 'Spare fixing', 'status': 'listed'},
+ {'group': 'C', 'brand': 'Universal', 'fit': 'DEK / MPM / GKG etc.', 'name_en': 'Squeegee storage cabinet', 'spec': 'Holds squeegee sets in fixed positions', 'status': 'listed'},
+ {'group': 'C', 'brand': 'Panasonic / Fuji / Yamaha', 'fit': 'Panasonic / Fuji GPX / Yamaha / MPM', 'name_en': 'Squeegee storage cabinet', 'spec': 'Brand-specific slots', 'status': 'listed'},
+ {'group': 'C', 'brand': 'Custom', 'fit': 'Custom', 'name_en': 'Squeegee storage cabinet, custom size', 'spec': 'Built to your squeegee count and lengths', 'status': 'listed'},
+]
+DEK_SQA = [('SQA300', 170), ('SQA301', 200), ('SQA302', 250), ('SQA303', 300), ('SQA304', 350), ('SQA305', 400), ('SQA306', 440), ('SQA307', 483), ('SQA308', 510), ('SQA309', 535), ('SQA489', 580), ('SQA478', 610)]  # DEK SQA part number -> blade length mm

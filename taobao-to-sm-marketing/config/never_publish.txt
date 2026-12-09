@@ -1,5 +1,10 @@
-# One term per line (case-insensitive). scrub_check.py fails if any appears in marketing outputs.
-# Add each new supplier/shop name here when a kit starts.
+# One term per line (case-insensitive). scrub_check.py fails if any appears in marketing outputs (out/, except out/quote/).
+# Terms starting/ending with a Latin letter match whole-word-ish (no letter next to them); CJK/digits match as substrings.
+# Add every new shop name, shop brand (CN + pinyin/EN), supplier model number, phone, QQ/WeChat and listing id when a kit starts
+# (keep a kit copy in <kit>/config/never_publish.txt and merge it here when the kit is done: patch release).
+# This file is the ONLY public place where supplier names may appear.
+
+## platforms, currency, claims
 淘宝
 taobao
 tmall
@@ -29,3 +34,135 @@ warranty
 RoHS
 CE certified
 13430418836
+
+## AI radial splicing tape kit, 2026-11-20 (8 Taobao/Tmall shops)
+康鑫达科技
+深圳市康鑫达
+Kangxinda
+国威
+国威胶粘
+GW tape
+深达威
+康鑫隆
+深圳市康鑫隆
+康业
+KOYE
+创锦
+CJDZ
+深圳市创锦电子
+13760168656
+贺小姐
+SMT耗材工具工厂直销店
+武同善
+Meitu
+SGS
+ISO 9001
+patent
+专利
+AI-03M
+AI0300
+AI0500
+AI0305
+源头厂家
+厂家直销
+lead time
+ships within
+
+## PCB magazine rack kit, 2026-11-21 (13 Taobao shops)
+德清防静电品牌店
+德清
+德青
+Deqing
+MEITUXIUXIU
+鑫维
+XW001
+帅意
+SHUAIYI
+盈兴
+SY-13882
+启嘉工厂店
+启嘉
+防静电上下料架厂家
+乐清山川
+山川
+shanchuan
+A03lv
+1570676626
+417063256
+焱鑫
+成吉
+东莞防静电耗材
+仰途
+dq-65
+达丰
+米凯
+三威
+9805301S
+波峰焊回流焊设备配件
+HEXI
+787320465870
+537954572381
+673454417502
+1098004094390
+644530030304
+792785498993
+810070541406
+914720711150
+1055084573706
+1046378433969
+1074496167748
+1066666488204
+
+## jumper wire forming machine kit, 2026-12-09 (9 1688 shops)
+1688
+alibaba
+阿里
+Accio
+精华电
+精华
+JINGHUADIAN
+JHD
+HD-908
+HD908
+908K
+908P
+华达尔
+HUADAR
+HDE-536
+HDE536
+新比特
+XBT-009
+XBT
+富诺威
+FLOURISH
+FL-106
+FL-108
+FL106
+FL108
+胜川
+SHENGCHUAN
+SC-107D
+107D
+松达
+YF-500C
+YF500C
+美智达
+MEC-0090
+JP-300
+JP300
+奥成
+AOCEN
+YL-208
+YL208
+XINJE
+WEINVIEW
+威纶
+560396620679
+125151451
+中山市
+东莞市
+深圳市
+ISO9001
+certified
+in-stock
+ready stock

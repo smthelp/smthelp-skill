@@ -1,0 +1,3 @@
+# Kit-local never-publish terms (scrub_check.py and make_posters.py read this AND the skill's config/never_publish.txt).
+# Add at extraction time: every shop name (CN + pinyin/EN), shop brand, supplier model numbers, phones, QQ/WeChat ids,
+# listing / offer ids, factory city names that identify the supplier. Merge into the skill list when the kit is done.

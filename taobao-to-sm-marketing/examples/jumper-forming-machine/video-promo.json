@@ -1,0 +1,340 @@
+{
+ "format": "landscape",
+ "product_label": "Southern Machinery Jumper Wire Forming Machines",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+3%",
+ "outro": {
+  "title": "Jumper Wire Formers",
+  "subtitle": "SM-500 · SM-506 · Southern Machinery",
+  "image": "assets/02-sm500-front.jpg"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-sm500-run.mp4",
+     "a": 0,
+     "b": 4.9
+    }
+   ],
+   "kicker": "SM-500 SCRAP-FREE JUMPER FORMER",
+   "head": "Coil in.\nJumpers out.",
+   "bullets": [
+    "Automatic feed, cut, form and unload",
+    "No operator needed once it is set",
+    "U-shaped PCB jumpers from tinned copper wire"
+   ],
+   "vo": [
+    [
+     "Load a coil of tinned copper wire, set the span, and press start.",
+     "Load a coil of tinned copper wire, set the span, press start."
+    ],
+    [
+     "The S M five hundred feeds, cuts, forms and drops finished jumpers on its own.",
+     "The SM-500 feeds, cuts, forms and drops finished jumpers on its own."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "still",
+   "media": [
+    "assets/09-jumper-samples.jpg"
+   ],
+   "box": "v",
+   "kicker": "SCRAP-FREE CUTTING",
+   "head": "No offcut\nbetween parts",
+   "bullets": [
+    "Each jumper is cut straight from the coil",
+    "Up to 100% wire utilisation (SM catalogue figure)",
+    "Wire ends up on the board, not in the bin"
+   ],
+   "vo": [
+    [
+     "Each jumper is cut straight from the coil, with no offcut between parts.",
+     "Each jumper is cut straight from the coil - no offcut between parts."
+    ],
+    [
+     "Our catalogue rates wire utilisation at up to one hundred percent.",
+     "SM catalogue figure: up to 100% wire utilisation."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "still",
+   "media": [
+    "video-src/stills/diagram-1120x520.png"
+   ],
+   "box": "l",
+   "kicker": "ADJUSTABLE SIZES",
+   "head": "Span 5-30 mm",
+   "bullets": [
+    "Wire diameter W 0.5-0.8 mm",
+    "Span L 5-30 mm, adjustable",
+    "Lead lengths H1 / H2 set per job",
+    "One die set per wire diameter"
+   ],
+   "vo": [
+    [
+     "It runs zero point five to zero point eight millimetre wire, with a span from five to thirty millimetres.",
+     "0.5-0.8 mm wire, span from 5 to 30 mm."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "grid",
+   "media": [
+    "assets/04-sm500-shaft-drive.jpg",
+    "assets/06-sm500-wire-guide.jpg",
+    "assets/05-sm500-start-stop.jpg",
+    "assets/03-sm500-three-views.jpg"
+   ],
+   "box": "v",
+   "kicker": "FULL MECHANICAL DRIVE",
+   "head": "Built for\nlong runs",
+   "bullets": [
+    "Shaft-driven cutting and forming dies",
+    "Japan SKD11 tool steel",
+    "Wire guide groove at the feed",
+    "Counter and start / stop switches"
+   ],
+   "vo": [
+    [
+     "A full mechanical drive and S K D eleven tool steel keep every stroke repeatable.",
+     "Full mechanical drive and SKD11 tool steel keep every stroke repeatable."
+    ],
+    [
+     "A built-in counter shows the batch count.",
+     "A built-in counter shows the batch count."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "specs",
+   "kicker": "SM-500 AT A GLANCE",
+   "head": "Up to 7,200 jumpers per hour",
+   "specs": [
+    [
+     "7,200",
+     "pcs/h, maximum"
+    ],
+    [
+     "0.5-0.8 mm",
+     "wire diameter"
+    ],
+    [
+     "5-30 mm",
+     "span, adjustable"
+    ],
+    [
+     "up to 100%",
+     "wire use (SM figure)"
+    ],
+    [
+     "SKD11",
+     "tool steel"
+    ],
+    [
+     "220 VAC",
+     "50/60 Hz"
+    ],
+    [
+     "320 × 300",
+     "mm bench footprint"
+    ],
+    [
+     "No air",
+     "fully mechanical"
+    ]
+   ],
+   "vo": [
+    [
+     "Up to seven thousand two hundred jumpers an hour, on a bench-top footprint, from a standard two hundred and twenty volt supply.",
+     "Up to 7,200 jumpers an hour, bench-top, on 220 VAC."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "still",
+   "media": [
+    "assets/11-offset-bend-shapes.jpg"
+   ],
+   "box": "l",
+   "kicker": "K-BEND VERSION",
+   "head": "K-bend and\noffset jumpers",
+   "bullets": [
+    "Custom K-bend forming die",
+    "Made to your drawing",
+    "Send a drawing or a sample"
+   ],
+   "vo": [
+    [
+     "Need offset bends? The K-bend version is made to your drawing.",
+     "Need offset bends? The K-bend version is made to your drawing."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "still",
+   "media": [
+    "assets/12-sm506-machine.png"
+   ],
+   "box": "v",
+   "kicker": "SM-506 SPECIAL-SHAPE FORMER",
+   "head": "Many shapes,\none machine",
+   "bullets": [
+    "PLC control, touch-screen operation",
+    "Stepper-motor wire feed",
+    "Feed length set on the screen",
+    "Multi-group die combination"
+   ],
+   "vo": [
+    [
+     "For special shapes, the S M five oh six adds a P L C, a touch screen and a stepper-motor wire feed.",
+     "For special shapes, the SM-506 adds a PLC, a touch screen and a stepper-motor wire feed."
+    ],
+    [
+     "One multi-die set forms many shapes.",
+     "One multi-die set forms many shapes."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "still",
+   "media": [
+    "assets/14-shaped-wire-cases.png"
+   ],
+   "box": "l",
+   "kicker": "SM-506 WIRE PARTS",
+   "head": "U, L, Z\nand zigzag",
+   "bullets": [
+    "Wire 0.5-1.2 mm",
+    "3,600 pcs/h (depends on shape)",
+    "Compressed air required",
+    "220 VAC 50 Hz, 120 W"
+   ],
+   "vo": [
+    [
+     "U, L, Z and zigzag parts, from wire up to one point two millimetres, at three thousand six hundred pieces an hour.",
+     "U, L, Z and zigzag parts, wire up to 1.2 mm, 3,600 pcs/h."
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-feed-die.mp4",
+     "a": 2.0,
+     "b": 6.0
+    },
+    {
+     "src": "video-src/c-die-closeup.mp4",
+     "a": 0,
+     "b": 3.0
+    },
+    {
+     "src": "video-src/c-inside-adjust.mp4",
+     "a": 0,
+     "b": 1.9
+    },
+    {
+     "src": "video-src/c-jumpers-out.mp4",
+     "a": 0,
+     "b": 1.6
+    }
+   ],
+   "kicker": "MADE TO ORDER",
+   "head": "Custom versions",
+   "bullets": [
+    "Large-wire former, 0.8-1.6 mm",
+    "Heavy-duty wire bender, 1.5-2.0 mm",
+    "Compact and quick-adjust formers",
+    "Straight-cut jumper formers"
+   ],
+   "vo": [
+    [
+     "Larger wire, heavy-duty bending, compact and quick-adjust formers.",
+     "Larger wire, heavy-duty bending, compact and quick-adjust formers."
+    ],
+    [
+     "Custom versions are built and quoted per project.",
+     "Custom versions are built and quoted per project."
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "clip",
+   "box": "v",
+   "clips": [
+    {
+     "src": "video-src/c-sleeving-mech.mp4",
+     "a": 0,
+     "b": 4.6,
+     "crop": [
+      0.34,
+      0.93
+     ]
+    }
+   ],
+   "kicker": "SM-505 SLEEVING VERSION",
+   "head": "Sleeved\njumpers",
+   "bullets": [
+    "Wire and Teflon sleeve in one cycle",
+    "Sleeve 1.2 / 1.5 / 2.0 mm",
+    "Wire 0.6-0.8 mm, span 5-50 mm",
+    "Custom project"
+   ],
+   "vo": [
+    [
+     "The S M five oh five feeds wire and Teflon sleeve, then sleeves, cuts and forms in one cycle.",
+     "The SM-505 feeds wire and Teflon sleeve, then sleeves, cuts and forms in one cycle."
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "still",
+   "media": [
+    "assets/01-sm500-catalogue.png"
+   ],
+   "box": "v",
+   "kicker": "HOW TO ORDER",
+   "head": "Send us",
+   "bullets": [
+    "Wire diameter and wire type",
+    "Jumper drawing: span and lead lengths",
+    "Quantity per day",
+    "A sample for special shapes"
+   ],
+   "vo": [
+    [
+     "Send your wire diameter, jumper drawing and daily quantity. We recommend the right model.",
+     "Send your wire diameter, jumper drawing and daily quantity - we recommend the right model."
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "outro",
+   "vo": [
+    [
+     "Southern Machinery jumper wire forming machines.",
+     "Southern Machinery jumper wire forming machines."
+    ]
+   ]
+  }
+ ]
+}

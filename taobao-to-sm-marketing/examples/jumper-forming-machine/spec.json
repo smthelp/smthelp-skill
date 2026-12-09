@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "title": "Jumper Wire Forming Machine SM-500 / SM-506 – Southern Machinery",
+  "subject": "SM-500 scrap-free jumper wire forming machine (coil to U-shaped PCB jumpers, 0.5–0.8 mm wire, up to 7,200 pcs/h) and SM-506 wire special-shape forming machine (PLC, touch screen, 0.5–1.2 mm wire)",
+  "keywords": "jumper wire forming machine, jumper forming machine, scrap-free jumper forming machine, PCB jumper wire machine, U-shaped jumper machine, K-bend jumper machine, wire special-shape forming machine, THT lead forming, Southern Machinery",
+  "allow_brands": [
+   "Omron"
+  ]
+ },
+ "title": {
+  "eyebrow": "THT · JUMPER FORMING",
+  "name": "Jumper Wire Forming Machines SM-500 / SM-506",
+  "subtitle": "From one coil to thousands of jumpers – no offcuts",
+  "tagline": "Scrap-free · Up to 7,200 pcs/h · Special shapes",
+  "date": "December 2026",
+  "image": "02-sm500-front.jpg",
+  "notes": "Facts from the kit fact table (Southern Machinery catalogue first) and the approved English copy pack. Values marked * are to be confirmed. Codes SM-500K and SM-500-C-* are proposed codes, to be confirmed. 'Up to 100% wire utilisation' is an SM catalogue figure."
+ },
+ "contents": [
+  [
+   "The Problem",
+   "Cutting and bending jumpers by hand"
+  ],
+  [
+   "SM-500 and SM-506",
+   "Two machines, coil to finished part"
+  ],
+  [
+   "Features & Benefits",
+   "Scrap-free cut, mechanical drive, special shapes"
+  ],
+  [
+   "Choosing a Model",
+   "Comparison, jumper dimensions, specifications, models"
+  ],
+  [
+   "Operation & Custom",
+   "Workflow steps and made-to-order versions"
+  ],
+  [
+   "FAQ & Contact",
+   "Common questions and how to order"
+  ]
+ ],
+ "slides": [
+  {
+   "type": "pains",
+   "title": "Jumpers by Hand or Bought In",
+   "lead": "Many through-hole lines still cut and bend wire links by hand, or buy pre-formed jumpers in fixed sizes. Both cost more than they need to.",
+   "items": [
+    [
+     "Slow hand cutting",
+     "Each jumper cut, bent and counted by an operator"
+    ],
+    [
+     "Offcuts",
+     "Wire lost between parts ends up in the scrap bin"
+    ],
+    [
+     "Uneven legs",
+     "Hand-bent lead lengths vary from part to part"
+    ],
+    [
+     "Fixed bought-in sizes",
+     "A stock of many jumper sizes to buy and store"
+    ],
+    [
+     "Counting by hand",
+     "Batch quantities checked piece by piece"
+    ],
+    [
+     "Special shapes",
+     "Offset and multi-bend parts formed one at a time"
+    ]
+   ],
+   "notes": "Grounded in the approved copy pack (headline, applications, LinkedIn post). No failure or saving statistics are claimed."
+  },
+  {
+   "type": "overview",
+   "title": "SM-500 · Scrap-Free Jumper Former",
+   "lead": "Load a coil of tinned copper wire, set the span and press start: the SM-500 feeds, cuts, forms and unloads finished U-shaped or straight jumpers with no offcut between parts, at up to 7,200 pcs/h.",
+   "apps": [
+    [
+     "Through-hole PCB assembly",
+     "Wire links on TV, audio, power and appliance boards"
+    ],
+    [
+     "LED and lighting boards",
+     "Many short U-jumpers per board"
+    ],
+    [
+     "Insertion lines",
+     "Jumpers pre-formed to a fixed span"
+    ]
+   ],
+   "image": "02-sm500-front.jpg",
+   "caption": "SM-500: full mechanical drive, counter, wire guide groove",
+   "notes": "SM catalogue p.19: coil processed automatically into jumpers; auto feeding, cutting, forming, unloading; full mechanical structure; count function. Output 7,200 pcs/h is the maximum and depends on span and shape. Aluminium-core wire only in supplier text - to be confirmed, not shown."
+  },
+  {
+   "type": "overview",
+   "title": "SM-506 · Special-Shape Wire Former",
+   "lead": "The SM-506 bends 0.5–1.2 mm wire into special shapes: PLC control, touch-screen operation, stepper-motor wire feed and a multi-group die set, automatic from coil to finished part at 3,600 pcs/h.",
+   "apps": [
+    [
+     "Component makers",
+     "Wire leads, links and clips"
+    ],
+    [
+     "Special jumpers",
+     "U, L, Z, zigzag and multi-bend forms"
+    ],
+    [
+     "In-house forming",
+     "Make shaped parts from coil, not buy them in"
+    ]
+   ],
+   "image": "12-sm506-machine.png",
+   "caption": "SM-506: PLC + touch screen, stepper wire feed",
+   "notes": "SM catalogue p.20 (SM's own model, no supplier equivalent). Compressed air required; catalogue unit '5-7 Mpa' is implausible - pressure to be confirmed."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 1 · Scrap-Free Forming",
+   "rows": [
+    [
+     [
+      "Scrap-free cutting",
+      "Each jumper cut straight from the coil"
+     ],
+     [
+      "No offcut between parts",
+      "Up to 100% wire utilisation*"
+     ],
+     [
+      "Lower wire cost",
+      "Wire ends on the board, not in scrap"
+     ]
+    ],
+    [
+     [
+      "Coil in, jumpers out",
+      "Automatic feed, cut, form, unload"
+     ],
+     [
+      "No hand feeding",
+      "No cutting or counting once set"
+     ],
+     [
+      "Frees the operator",
+      "One person runs it beside other work"
+     ]
+    ],
+    [
+     [
+      "Full mechanical drive",
+      "Shaft-driven cutting and forming dies"
+     ],
+     [
+      "Few electronics",
+      "Stable, repeatable strokes"
+     ],
+     [
+      "Long, steady runs",
+      "Simple maintenance"
+     ]
+    ]
+   ],
+   "notes": "* 'Up to 100% wire utilisation' is an SM catalogue figure (SM-500, catalogue p.19). Wording from the approved copy pack FAB 1-3."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 2 · Range, Tools and Special Shapes",
+   "rows": [
+    [
+     [
+      "Adjustable span",
+      "Span L 5–30 mm on the SM-500"
+     ],
+     [
+      "Covers common pitches",
+      "Lead lengths H1 / H2 adjustable*"
+     ],
+     [
+      "Fewer machines",
+      "Fewer bought-in jumper sizes"
+     ]
+    ],
+    [
+     [
+      "SKD11 tool steel",
+      "Japan SKD11 cutters and forming tools"
+     ],
+     [
+      "Hard, wear-resistant",
+      "Known-brand electrical parts"
+     ],
+     [
+      "Clean cuts, long runs",
+      "Easy-to-source spares"
+     ]
+    ],
+    [
+     [
+      "SM-506 multi-die set",
+      "PLC, touch screen, stepper feed"
+     ],
+     [
+      "Length set on screen",
+      "One machine, many shapes"
+     ],
+     [
+      "Quick changeover",
+      "U, L, Z, zigzag, multi-bend"
+     ]
+    ]
+   ],
+   "notes": "* SM-500 lead length: catalogue text 2-5 mm vs catalogue table H1 3-8 / H2 1-12 mm vs supplier H1 3.5-7 or 5-8 / H2 3.5-7 mm - to be confirmed. Omron and Delixi are named only to identify electrical components; Southern Machinery is not affiliated with them."
+  },
+  {
+   "type": "table",
+   "title": "SM-500 or SM-506 · Which One?",
+   "columns": [
+    "",
+    "SM-500 jumper former",
+    "SM-506 special-shape former"
+   ],
+   "widths": [
+    2.0,
+    4.4,
+    4.4
+   ],
+   "rows": [
+    [
+     "Main job",
+     "U-shaped and straight PCB jumpers",
+     "Special-shaped wire parts, many shapes"
+    ],
+    [
+     "Shapes",
+     "U, straight; K-bend on SM-500K",
+     "U, L, Z, zigzag, multi-bend"
+    ],
+    [
+     "Set-up",
+     "Set span; die set per wire diameter",
+     "Feed length set on the touch screen"
+    ],
+    [
+     "Control",
+     "Full mechanical, counter",
+     "PLC + touch screen"
+    ],
+    [
+     "Speed",
+     "Up to 7,200 pcs/h",
+     "3,600 pcs/h"
+    ],
+    [
+     "Utilities",
+     "220 VAC only",
+     "220 VAC + compressed air"
+    ],
+    [
+     "Footprint",
+     "Bench-top, L320 x W300 mm",
+     "L560 x W420 mm"
+    ],
+    [
+     "Choose it when",
+     "High volumes of standard jumpers at the lowest wire cost",
+     "Several bent wire shapes from one machine"
+    ]
+   ],
+   "footer": "Actual output depends on span and shape. Send your jumper drawing for a recommendation.",
+   "notes": "From the copy pack section 4. SM-500K code to be confirmed; SM-500K specs other than the K-bend die are assumed as SM-500 - to be confirmed."
+  },
+  {
+   "type": "gallery",
+   "title": "Jumper Dimensions & Shapes",
+   "lead": "Send us L, H1, H2 and W – or a sample – and we confirm the machine and die set for your jumper.",
+   "items": [
+    {
+     "image": "07-jumper-dimension-diagram-4x.png",
+     "head": "Reading the drawing",
+     "body": [
+      "L = span, H1 / H2 = leads",
+      "W = wire diameter"
+     ],
+     "fit": true
+    },
+    {
+     "image": "08-u-jumpers-sizes.jpg",
+     "head": "U-shaped jumpers",
+     "body": [
+      "SM-500: span 5–30 mm",
+      "Wire 0.5–0.8 mm"
+     ],
+     "fit": true
+    },
+    {
+     "image": "11-offset-bend-shapes.jpg",
+     "head": "K-bend / offset",
+     "body": [
+      "SM-500K die version",
+      "Made to your drawing"
+     ],
+     "fit": true
+    },
+    {
+     "image": "14-shaped-wire-cases.png",
+     "head": "Special shapes",
+     "body": [
+      "SM-506 multi-die set",
+      "Wire 0.5–1.2 mm"
+     ],
+     "fit": true
+    }
+   ],
+   "imgh": 2.5,
+   "notes": "Dimension convention from the SM catalogue drawing: L span between the legs, H1 / H2 lead (leg) lengths, W wire diameter. SM-500 H1 3-8 / H2 1-12 mm (SM table) - to be confirmed. SM-500K code to be confirmed."
+  },
+  {
+   "type": "table",
+   "title": "Specifications",
+   "columns": [
+    "Item",
+    "SM-500",
+    "SM-506"
+   ],
+   "widths": [
+    2.4,
+    4.2,
+    4.2
+   ],
+   "rows": [
+    [
+     "Function",
+     "Coil to U / straight jumpers",
+     "Coil to special-shaped parts"
+    ],
+    [
+     "Control",
+     "Full mechanical, counter",
+     "PLC, touch screen"
+    ],
+    [
+     "Wire feed",
+     "Mechanical, from coil",
+     "Stepper motor, set on screen"
+    ],
+    [
+     "Wire diameter W",
+     "0.5–0.8 mm (die set per size)",
+     "0.5–1.2 mm"
+    ],
+    [
+     "Span L",
+     "5–30 mm adjustable",
+     "Per die set / drawing"
+    ],
+    [
+     "Lead length H1 / H2",
+     "3–8 mm / 1–12 mm*",
+     "Per die set / drawing"
+    ],
+    [
+     "Output",
+     "Up to 7,200 pcs/h",
+     "3,600 pcs/h"
+    ],
+    [
+     "Tools / electrics",
+     "Japan SKD11 · Omron / Delixi",
+     "Japan SKD11 · Omron / Delixi"
+    ],
+    [
+     "Motor power",
+     "65 W*",
+     "120 W"
+    ],
+    [
+     "Power supply",
+     "220 VAC, 50/60 Hz",
+     "220 VAC, 50 Hz"
+    ],
+    [
+     "Compressed air",
+     "Not required",
+     "Required, pressure*"
+    ],
+    [
+     "Dimensions L x W x H",
+     "320 x 300 x 490 mm*",
+     "560 x 420 x 490 mm"
+    ],
+    [
+     "Weight",
+     "35 kg*",
+     "85 kg"
+    ]
+   ],
+   "footer": "* To be confirmed. Omron and Delixi identify the electrical parts used; Southern Machinery is not affiliated with them.",
+   "notes": "SM catalogue p.19-20 values. To be confirmed: SM-500 lead length (text 2-5 mm vs table H1 3-8 / H2 1-12 mm), motor power (65 W catalogue vs 90 W supplier), height (490 vs 520 mm), weight (35 vs 30 kg); SM-506 air pressure (catalogue '5-7 Mpa', unit implausible). SM-500 finish: high-temperature spray / anodised surface, hard chrome."
+  },
+  {
+   "type": "table",
+   "title": "Model Selection",
+   "columns": [
+    "Code",
+    "Machine",
+    "Wire",
+    "Output",
+    "Type"
+   ],
+   "widths": [
+    2.0,
+    4.4,
+    1.9,
+    1.7,
+    1.5
+   ],
+   "rows": [
+    [
+     "SM-500",
+     "Scrap-free jumper former, U / straight",
+     "0.5–0.8 mm",
+     "7,200 pcs/h",
+     "Standard"
+    ],
+    [
+     "SM-500K",
+     "K-bend (offset) version, to your drawing",
+     "0.5–0.8 mm",
+     "Per drawing",
+     "To drawing"
+    ],
+    [
+     "SM-506",
+     "Special-shape wire former, PLC + touch screen",
+     "0.5–1.2 mm",
+     "3,600 pcs/h",
+     "Standard"
+    ],
+    [
+     "SM-505",
+     "Jumper sleeving former, Teflon sleeve",
+     "0.6–0.8 mm",
+     "2,400 pcs/h",
+     "Custom"
+    ],
+    [
+     "SM-500-C-LW",
+     "Large-wire jumper former, touch screen",
+     "0.8–1.6 mm",
+     "3,600–4,000",
+     "Custom"
+    ],
+    [
+     "SM-500-C-HD",
+     "Heavy-duty wire bender, touch screen",
+     "1.5–2.0 mm",
+     "Up to 4,500",
+     "Custom"
+    ],
+    [
+     "SM-500-C-DS",
+     "Digital-display programmable, special shapes",
+     "0.5–1.0 mm",
+     "7,200 pcs/h",
+     "Custom"
+    ],
+    [
+     "SM-500-C-MINI",
+     "Compact digital-display jumper former",
+     "0.5–0.6 / 0.8–1.0 mm",
+     "8,500 pcs/h",
+     "Custom"
+    ],
+    [
+     "SM-500-C-QC",
+     "Quick-adjust, span without die change, K-bend",
+     "On request",
+     "7,500 pcs/h",
+     "Custom"
+    ],
+    [
+     "SM-500-C-ST",
+     "Straight-cut / aluminium-core jumper former",
+     "0.5–0.8 mm",
+     "4,500–7,200",
+     "Custom"
+    ]
+   ],
+   "footer": "Output in pcs/h, maximum, depends on span and shape. Custom versions are made to order; specifications confirmed per project.",
+   "notes": "Code to be confirmed: SM-500K and all SM-500-C-* codes (proposed codes). SM-500, SM-506, SM-505 are SM catalogue codes. SM-500-C-LW wire: 0.8-1.6 mm (title) vs 1.0-2.0 mm (table) - to be confirmed. SM-500-C-QC wire diameter not stated by the source - on request. SM-500K specs other than the K-bend die to be confirmed. Spare cutter (SM-500-CT, code and item to be confirmed) not shown."
+  },
+  {
+   "type": "process",
+   "title": "How the SM-500 Works",
+   "lead": "Set it once per jumper size; feeding, cutting, forming and unloading then run on their own.",
+   "steps": [
+    [
+     "Load the coil",
+     "Tinned copper wire, 0.5–0.8 mm"
+    ],
+    [
+     "Thread the wire",
+     "Through the wire guide groove"
+    ],
+    [
+     "Set the size",
+     "Span L and lead lengths H1 / H2"
+    ],
+    [
+     "Press start",
+     "Start / stop switches on top"
+    ],
+    [
+     "Feed, cut, form",
+     "Automatic, no offcut between parts"
+    ],
+    [
+     "Collect and count",
+     "Jumpers drop out; counter shows the batch"
+    ]
+   ],
+   "per_row": 6,
+   "images": [
+    [
+     "01-sm500-catalogue.png",
+     "Coil on the pay-off"
+    ],
+    [
+     "06-sm500-wire-guide.jpg",
+     "Wire guide groove"
+    ],
+    [
+     "05-sm500-start-stop.jpg",
+     "Start / stop switches"
+    ]
+   ],
+   "notes": "Steps from the SM catalogue (auto feeding, cutting, forming, unloading; counter) and product photos (wire guide groove, start/stop switches). SM-506: feed length is set on the touch screen instead of mechanically."
+  },
+  {
+   "type": "gallery",
+   "title": "Custom Versions · Made to Order",
+   "lead": "Also made to order: a digital-display programmable former, a quick-adjust former with K-bend option and a straight-cut / aluminium-core former. Send a drawing or sample.",
+   "items": [
+    {
+     "image": "15-sm505-sleeving.png",
+     "head": "SM-505 sleeving",
+     "body": [
+      "Teflon sleeve 1.2 / 1.5 / 2.0",
+      "Sleeve, cut and form"
+     ],
+     "fit": true
+    },
+    {
+     "image": "20-custom-large-wire.jpg",
+     "head": "Large-wire former",
+     "body": [
+      "Wire 0.8–1.6 mm",
+      "Span up to 200 mm"
+     ],
+     "fit": true
+    },
+    {
+     "image": "22-custom-heavy-duty.jpg",
+     "head": "Heavy-duty bender",
+     "body": [
+      "Wire 1.5–2.0 mm",
+      "Touch screen"
+     ],
+     "fit": true
+    },
+    {
+     "image": "23-custom-digital-compact.jpg",
+     "head": "Compact former",
+     "body": [
+      "Span 5–30 mm, no die change",
+      "Up to 8,500 pcs/h"
+     ],
+     "fit": true
+    }
+   ],
+   "imgh": 2.5,
+   "notes": "Custom versions = models.py group D (status custom). Codes SM-500-C-* are proposals - code to be confirmed. SM-505 dimensions (L320 x W300 x H490 mm at 75 kg) and air pressure to be confirmed. Specifications of custom versions are confirmed per project."
+  },
+  {
+   "type": "pains",
+   "title": "Frequently Asked Questions",
+   "lead": "Questions we hear most from EMS engineers and buyers.",
+   "items": [
+    [
+     "What wire does the SM-500 use?",
+     "Coils of tinned copper wire, 0.5–0.8 mm; one die set per wire diameter."
+    ],
+    [
+     "What does scrap-free mean?",
+     "No offcut between parts: up to 100% wire utilisation (SM catalogue figure)."
+    ],
+    [
+     "Which jumper sizes?",
+     "Span 5–30 mm adjustable. Send your drawing and we confirm the set-up."
+    ],
+    [
+     "How fast is it?",
+     "Up to 7,200 pcs/h (SM-500), 3,600 pcs/h (SM-506), by span and shape."
+    ],
+    [
+     "K-bend or special shapes?",
+     "K-bend on the SM-500K die version; many shapes on the SM-506."
+    ],
+    [
+     "Compressed air?",
+     "SM-500: 220 VAC only. SM-506: compressed air required."
+    ]
+   ],
+   "notes": "From the copy pack FAQ. Aluminium-core wire, lead-length ranges and SM-506 air pressure are to be confirmed and are not stated. SM-500K code to be confirmed. Spare parts: cutters and forming tools available - give the machine code."
+  },
+  {
+   "type": "summary",
+   "title": "Summary",
+   "lead": "Make your own PCB jumpers and wire parts from coil. Send your jumper drawing and daily quantity for a recommendation.",
+   "items": [
+    [
+     "Scrap-free",
+     "No offcut between parts (SM-500)"
+    ],
+    [
+     "Up to 7,200 pcs/h",
+     "Span 5–30 mm, wire 0.5–0.8 mm"
+    ],
+    [
+     "Special shapes",
+     "SM-506: PLC, touch screen, 0.5–1.2 mm"
+    ],
+    [
+     "Made to order",
+     "K-bend, sleeving, large-wire versions"
+    ]
+   ],
+   "cta": "info@smthelp.com · WhatsApp +86 136 0256 2576 · www.smthelp.com"
+  }
+ ]
+}

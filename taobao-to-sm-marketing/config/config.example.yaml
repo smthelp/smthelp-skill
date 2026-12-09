@@ -1,33 +1,47 @@
-# taobao-to-sm-marketing - per-kit configuration. Copy to <kit>/kit.yaml and edit.
+# taobao-to-sm-marketing v2 - per-kit configuration. new_kit.py copies this to <kit>/kit.yaml and fills product.*.
+# Every script reads it through tools/kitcfg.py. Internal file: never publish it (price basis + shop live here).
 product:
-  name_en: "SMT Stencil Wiping Paper Rolls"        # product name used in titles
-  slug: "SM-Stencil-Wiping-Paper"                  # file name prefix for outputs
-  category: consumable                              # consumable | spare-part | equipment
-  code_prefix: "SM-WP"                              # SM model code prefix (keep printer models as text)
+  name_en: "SMT Stencil Wiping Paper Rolls"     # English product name (titles, PPT, copy PDF header)
+  slug: "SM-Stencil-Wiping-Paper"               # FILE PREFIX of every output: out/copy/<slug>-Marketing-Copy-EN.txt,
+                                                #   out/video/<slug>-Promo-EN.mp4, out/<slug>-Landing-Page.zip, posters ...
+  category: consumable                          # consumable | spare-part | equipment
+  code_prefix: "SM-WP"                          # SM code scheme comes from Jason (or SM's own catalogue first)
+  theme: ""                                     # Jason's theme / angle for this product, in his words
 sources:
-  pdf_dir: "sources/"                               # Taobao page PDFs (browser "save as PDF")
-  price_shop: "Youzuo"                              # shop whose prices are the basis (internal only)
-  price_rule: lowest_variant                        # lowest_variant | per_sku
+  pdf_dir: "sources/"                           # Taobao / Tmall / 1688 pages saved as PDF (+ mp4 videos)
+  platform: taobao                              # taobao | tmall | 1688 | mixed
+  sm_catalogue: []                              # SM's own PDFs / pages used first, e.g. ["sources/SM-Catalogue.pdf p.19-21"]
+  price_shop: null                              # shop letter whose prices are the basis, e.g. "A" (names stay in facts.md)
+  price_rule: null                              # lowest_variant | per_sku  (null = no quote yet)
+  price_read: null                              # pdf | live_page  (1688 PDFs often lack per-SKU prices -> browser reads the live SKU panel)
 pricing:
-  formula: "round(CNY * markup / fx)"
+  formula: "round(CNY * markup / fx)"           # Jason's rule; change only when he says so
   markup: 2.0
   fx: 6.6
   currency: USD
   incoterm: "EXW Shenzhen (FOB on request)"
-  placeholders: ["payment terms", "lead time", "validity"]   # shown as [to be confirmed]
+  placeholders: ["payment terms", "delivery time", "validity"]   # shown as [to be confirmed]
 brand:
-  contacts:
-    email: info@smthelp.com
-    whatsapp: "+86 136 0256 2576"
-    web: www.smthelp.com
-  allow_brands: []        # printer brands the ppt validator would block but are needed as compatibility ids
+  contacts: {email: info@smthelp.com, whatsapp: "+86 136 0256 2576", web: www.smthelp.com}
+  allow_brands: []                              # compatibility brands the PPT validator must accept (also spec.json meta.allow_brands)
   not_affiliated_line: true
-outputs:
-  ppt: {slides: 17, template: smt-product-ppt-rebrand}
-  landing: {languages: [en, es, pt, fr, ar, ru, zh], calculator: auto}
-  video: {promo_seconds: [60, 95], shorts_seconds: [20, 26], voice: edge-tts, subtitles: true}
+outputs:                                        # set false for outputs Jason did not ask for
+  copy: {txt: true, pdf: true, images: [], title: ""}          # images = file names in assets/ for the copy-PDF header
+  ppt: {slides: 17, template: smt-product-ppt-rebrand, name: ""}  # name = SEO file name, e.g. <Product>-<Brands>-Southern-Machinery.pptx
+  landing: {languages: [en, es, pt, fr, ar, ru, zh], single_file: true, embed_videos: true, open_points: false, zip: ""}
+  video: {promo_seconds: [60, 95], shorts_seconds: [20, 26], voice: en-US-AndrewNeural, subtitles: true, clean: true, end_card_www: true}
   seo_txt: true
+  posters: {enabled: true, formats: [social, story, a4], spec: posters.json}   # social 1080x1350, story 1080x1920, A4 300 dpi + PDF
   quote: {xlsx: true, pdf: true, separate_from_marketing: true}
+quote:                                          # texts of the price list (prices only from models.py)
+  title: ""                                     # default product.name_en
+  unit: "unit"                                  # roll / rack / machine ...
+  qno: ""                                       # quotation number prefix, e.g. SM-Q-WP
+  images: []                                    # 1-2 file names in assets/
+  notes: []                                     # numbered notes; default = generic notes with [to be confirmed] terms
+paths:
+  repo: /workspace/repos/smthelp-skill          # smthelp-skill clone (or env SMTHELP_SKILL_REPO)
+  pptr: /workspace/work/pptr                    # patched ppt-rebrand copy from scripts/patch_pptr.sh
 delivery:
-  drive_parent: "1kCyHebraG0s8IRP_afGmnxQKOMM96yOs"  # upload only when asked
+  drive_parent: null                            # Drive folder id for uploads - fill per kit; upload only when Jason asks
   github_push: false

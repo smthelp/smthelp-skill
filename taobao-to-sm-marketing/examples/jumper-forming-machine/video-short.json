@@ -1,0 +1,98 @@
+{
+ "format": "vertical",
+ "product_label": "SM Jumper Wire Forming Machines",
+ "voice": "en-US-AndrewNeural",
+ "outro": {
+  "title": "Jumper Formers",
+  "subtitle": "SM-500 · SM-506",
+  "image": "assets/02-sm500-front.jpg"
+ },
+ "scenes": [
+  {
+   "id": "v1",
+   "kind": "clip",
+   "clips": [
+    {
+     "src": "video-src/c-sm500-run.mp4",
+     "a": 0,
+     "b": 4.9
+    }
+   ],
+   "box": "v",
+   "kicker": "SM-500 JUMPER FORMER",
+   "head": "Coil in.\nJumpers out.",
+   "vo": [
+    [
+     "A coil of tinned copper wire in, finished P C B jumpers out.",
+     "A coil of tinned copper wire in, finished PCB jumpers out."
+    ],
+    [
+     "No operator needed.",
+     "No operator needed."
+    ]
+   ]
+  },
+  {
+   "id": "v2",
+   "kind": "still",
+   "media": [
+    "assets/09-jumper-samples.jpg"
+   ],
+   "box": "v",
+   "kicker": "SCRAP-FREE CUTTING",
+   "head": "Up to\n7,200 pcs/h",
+   "vo": [
+    [
+     "Scrap-free cutting, with no offcut between parts.",
+     "Scrap-free cutting - no offcut between parts."
+    ],
+    [
+     "Up to seven thousand two hundred jumpers an hour.",
+     "Up to 7,200 jumpers an hour."
+    ]
+   ]
+  },
+  {
+   "id": "v3",
+   "kind": "still",
+   "media": [
+    "video-src/stills/diagram-960x600.png"
+   ],
+   "box": "l",
+   "kicker": "0.5-0.8 MM WIRE",
+   "head": "Span 5-30 mm",
+   "vo": [
+    [
+     "Span from five to thirty millimetres.",
+     "Span from 5 to 30 mm."
+    ]
+   ]
+  },
+  {
+   "id": "v4",
+   "kind": "still",
+   "media": [
+    "assets/12-sm506-machine.png"
+   ],
+   "box": "v",
+   "kicker": "SM-506 · PLC + TOUCH SCREEN",
+   "head": "Special\nshapes",
+   "vo": [
+    [
+     "Need special shapes? The S M five oh six, with P L C and touch screen.",
+     "Need special shapes? The SM-506, with PLC and touch screen."
+    ]
+   ]
+  },
+  {
+   "id": "v5",
+   "kind": "outro",
+   "vo": [
+    [
+     "Southern Machinery jumper formers.",
+     "Southern Machinery jumper formers."
+    ]
+   ]
+  }
+ ]
+}

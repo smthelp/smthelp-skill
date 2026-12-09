@@ -1,0 +1,3 @@
+# Accepted scrub exceptions for THIS kit: "file-glob|term" per line (Jason must have accepted each one).
+# Example (Jason 2026-11-20): the fixed PPT After-sales template slide says "1 day lead-time (spare parts)".
+# *.pptx|lead time

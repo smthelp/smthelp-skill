@@ -1,0 +1,612 @@
+{
+ "meta": {
+  "title": "SMT PCB Magazine Rack, ESD Loader / Unloader Magazine – Southern Machinery",
+  "subject": "Adjustable ESD PCB magazine racks for automatic PCB loaders and unloaders: galvanised steel frame, black ESD PP slot plates, 50 slots on a 10 mm pitch, 355 to 535 mm footprints, 80 °C and 120 °C grades, compact, wide-slot, aluminium and custom versions",
+  "keywords": "SMT PCB magazine rack, ESD magazine rack, PCB loader magazine, PCB unloader magazine, anti-static PCB magazine, adjustable PCB rack, 355 x 320 x 563 magazine, heat-resistant magazine rack 120 °C, aluminium magazine rack, Southern Machinery",
+  "allow_brands": []
+ },
+ "title": {
+  "eyebrow": "PCB HANDLING · ESD",
+  "name": "SMT PCB Magazine Rack",
+  "subtitle": "Adjustable ESD magazines for automatic PCB loaders, unloaders and board storage",
+  "tagline": "50 slots · 10 mm pitch · ESD PP slot plates · 355 to 535 mm · 80 °C or 120 °C",
+  "date": "November 2026",
+  "image": "03-rack-355x320x563-studio.jpg",
+  "notes": "Facts from the kit fact table (facts.md), model list (models.py) and the approved English copy pack. Codes marked * are proposed codes in the existing S66xx family, to be confirmed. Unconfirmed values (surface resistance, slot width/depth, load, aluminium temperature rating, fire rating) are shown as 'on request'."
+ },
+ "contents": [
+  [
+   "Overview",
+   "What the magazine rack does on your line"
+  ],
+  [
+   "Features & Benefits",
+   "ESD slot plates, pitch, adjustment, frame"
+  ],
+  [
+   "Model Selection",
+   "Standard, compact, wide-slot and aluminium"
+  ],
+  [
+   "Construction & Custom",
+   "Materials, specifications, made-to-order versions"
+  ],
+  [
+   "How to Use",
+   "Setting the width and loading boards"
+  ],
+  [
+   "FAQ & Contact",
+   "Common questions and how to order"
+  ]
+ ],
+ "slides": [
+  {
+   "type": "overview",
+   "title": "Magazine Racks at a Glance",
+   "lead": "The magazine rack is where a PCB waits: before the printer, after reflow, between SMT and THT, on the way to test. Southern Machinery's ESD magazine racks give every board its own slot.",
+   "apps": [
+    [
+     "Loader and unloader magazine",
+     "Feeds boards in and collects them at line end"
+    ],
+    [
+     "Work-in-process buffer",
+     "Boards wait between process steps, kept apart"
+    ],
+    [
+     "Storage and transport",
+     "Same rack from line to storage to next process"
+    ]
+   ],
+   "image": "07-rack-on-magazine-loader.jpg",
+   "caption": "Magazine rack in place on an automatic PCB loader",
+   "notes": "Use on automatic PCB loaders and unloaders is confirmed by several market sources and the rack-on-loader photo. No loader brand is named; ask the customer for the loader model."
+  },
+  {
+   "type": "metrics",
+   "title": "Key Figures",
+   "items": [
+    [
+     "50",
+     "PCB slots",
+     "On a 10 mm pitch"
+    ],
+    [
+     "355–535",
+     "Rack length, mm",
+     "Five standard footprints"
+    ],
+    [
+     "50–460",
+     "Board width, mm",
+     "Set by the adjuster"
+    ],
+    [
+     "80 / 120 °C",
+     "Slot plate grades",
+     "Standard or heat-resistant"
+    ]
+   ],
+   "footer": "Compact 20 / 30-slot racks, a 25-slot wide-slot rack and aluminium versions are also available",
+   "notes": "50 slots on a 10 mm pitch on standard racks. Five footprints: 355 x 320 x 563, 355 x 315 x 580, 460 x 400 x 563, 535 x 460 x 570, 535 x 530 x 570 mm. Board width 50-460 mm across sizes. 80 °C standard and 120 °C heat-resistant slot plates."
+  },
+  {
+   "type": "pains",
+   "title": "Damage Between Process Steps",
+   "lead": "On many lines boards wait on a cart, a tray or a stack. Each one is a chance for a scratched board, a bent lead or a static hit.",
+   "items": [
+    [
+     "Boards touching",
+     "Stacked assemblies rub and scratch each other"
+    ],
+    [
+     "Static discharge",
+     "Sensitive SMD parts exposed on non-ESD surfaces"
+    ],
+    [
+     "Bent leads and parts",
+     "Loose handling knocks components"
+    ],
+    [
+     "One rack per product",
+     "Fixed racks do not follow board width changes"
+    ],
+    [
+     "No clear count",
+     "Hard to see how many boards are waiting"
+    ],
+    [
+     "Re-handling",
+     "Boards moved by hand from line to storage and back"
+    ]
+   ],
+   "notes": "Grounded in the approved copy pack (LinkedIn post and FAB bullets). No failure statistics are claimed."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 1 · Board Protection",
+   "rows": [
+    [
+     [
+      "ESD PP slot plates",
+      "Black static-dissipative polypropylene"
+     ],
+     [
+      "ESD-safe contact",
+      "Boards rest on ESD material, not trays"
+     ],
+     [
+      "Fewer static failures",
+      "Protects sensitive SMD parts"
+     ]
+    ],
+    [
+     [
+      "50 slots, 10 mm pitch",
+      "Numbered slots on standard racks"
+     ],
+     [
+      "Every board apart",
+      "Assemblies never touch, rub or stack"
+     ],
+     [
+      "Less handling damage",
+      "Clear count of boards per rack"
+     ]
+    ],
+    [
+     [
+      "80 °C or 120 °C grades",
+      "Standard or heat-resistant slot plates"
+     ],
+     [
+      "Grade for your process",
+      "Choose by the heat the rack will see"
+     ],
+     [
+      "Use near warm steps",
+      "Within the stated rating"
+     ]
+    ]
+   ],
+   "notes": "Surface resistance values differ between sources - give on request, do not quote a figure until confirmed."
+  },
+  {
+   "type": "fab",
+   "title": "FAB 2 · Adjustment & Frame",
+   "rows": [
+    [
+     [
+      "Buckle on a gear track",
+      "Moves the slot plate to board width"
+     ],
+     [
+      "Tool-free width change",
+      "On buckle models; screw on S6601A"
+     ],
+     [
+      "One rack, many products",
+      "Follows your product changes"
+     ]
+    ],
+    [
+     [
+      "Galvanised steel frame",
+      "Steel top and base plates"
+     ],
+     [
+      "Keeps its shape",
+      "Carried, stacked or clamped in a loader"
+     ],
+     [
+      "Boards stay square",
+      "To the loader push rod and conveyor"
+     ]
+    ],
+    [
+     [
+      "Shipped flat",
+      "Parts, assembled on site"
+     ],
+     [
+      "Smaller cartons",
+      "Assembly guide supplied"
+     ],
+     [
+      "Lower freight volume",
+      "On export orders"
+     ]
+    ]
+   ],
+   "notes": "Buckle on gear track on most models; S6601A uses screw adjustment. Racks ship as parts with an assembly guide."
+  },
+  {
+   "type": "gallery",
+   "title": "Design Details",
+   "items": [
+    {
+     "image": "12-gear-track-width-adjust-detail.jpg",
+     "head": "Gear-track buckle",
+     "body": [
+      "Lift, slide, lock",
+      "Width set without tools"
+     ],
+     "fit": true
+    },
+    {
+     "image": "11-rack-loaded-with-pcbs.jpg",
+     "head": "One board per slot",
+     "body": [
+      "50 slots, 10 mm pitch",
+      "Boards never touch"
+     ]
+    },
+    {
+     "image": "10-rack-narrow-width-setting.jpg",
+     "head": "Narrow-board setting",
+     "body": [
+      "Slot plate moved in",
+      "Boards from 50 mm"
+     ]
+    },
+    {
+     "image": "09-rack-top-base-view.jpg",
+     "head": "Steel frame",
+     "body": [
+      "Galvanised top and base",
+      "Black ESD PP slot plates"
+     ]
+    }
+   ],
+   "imgh": 2.7,
+   "notes": "Product photos, cleaned (logos, watermarks and overlay text removed)."
+  },
+  {
+   "type": "table",
+   "title": "Model Selection · 50-Slot Racks",
+   "columns": [
+    "Code",
+    "Outer size L x W x H (mm)",
+    "PCB size (mm)",
+    "Temp",
+    "Adjustment"
+   ],
+   "widths": [
+    1.7,
+    2.9,
+    2.5,
+    1.2,
+    2.6
+   ],
+   "rows": [
+    [
+     "S6601",
+     "355 x 320 x 563",
+     "350 x (50–250)",
+     "80 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "S6601A",
+     "355 x 315 x 580",
+     "350 x (80–250)",
+     "80 °C",
+     "Screw, plastic base"
+    ],
+    [
+     "S6602-P*",
+     "460 x 400 x 563",
+     "460 x (50–330)",
+     "80 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "S6603-P*",
+     "535 x 460 x 570",
+     "535 x (50–390)",
+     "80 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "S6604-P*",
+     "535 x 530 x 570",
+     "535 x (50–460)",
+     "80 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "SE6601",
+     "355 x 320 x 563",
+     "350 x (50–250)",
+     "120 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "SE6602",
+     "460 x 400 x 563",
+     "460 x (50–330)",
+     "120 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "SE6603",
+     "535 x 460 x 570",
+     "535 x (50–390)",
+     "120 °C",
+     "Buckle / gear track"
+    ],
+    [
+     "SE6604",
+     "535 x 530 x 570",
+     "535 x (50–460)",
+     "120 °C",
+     "Buckle / gear track"
+    ]
+   ],
+   "footer": "All models: 50 slots, 10 mm pitch, black ESD PP slot plates, galvanised steel frame.  * Code to be confirmed.",
+   "notes": "Codes marked * are proposed codes, to be confirmed. S6601A height 580 mm (563 mm in one size table) and the 535 x 530 PCB range (50-460 vs 120-460 mm) are to be confirmed per order."
+  },
+  {
+   "type": "table",
+   "title": "Model Selection · Compact & Aluminium",
+   "columns": [
+    "Code",
+    "Outer size L x W x H (mm)",
+    "PCB size (mm)",
+    "Slots",
+    "Version"
+   ],
+   "widths": [
+    2.1,
+    2.6,
+    2.2,
+    0.9,
+    3.1
+   ],
+   "rows": [
+    [
+     "S6608",
+     "355 x 320 x 263",
+     "350 x (50–250)",
+     "20",
+     "Compact, 80 °C"
+    ],
+    [
+     "S6607",
+     "355 x 320 x 363",
+     "350 x (50–250)",
+     "30",
+     "Compact, 80 °C"
+    ],
+    [
+     "S6601-25W*",
+     "355 x 320 x 563",
+     "350 x (50–250)",
+     "25",
+     "Wide slot 15 mm, 20 mm pitch, 80 °C"
+    ],
+    [
+     "S6601-AL*",
+     "355 x 320 x 563",
+     "350 x (50–250)",
+     "50",
+     "Aluminium, high temp (rating on request)"
+    ],
+    [
+     "S6602",
+     "460 x 400 x 563",
+     "460 x (50–330)",
+     "50",
+     "Aluminium, high temp (rating on request)"
+    ],
+    [
+     "S6601-ALS*",
+     "355 x 320 x 563",
+     "350 x (50–250)",
+     "50",
+     "Aluminium slot rails, 80 °C"
+    ]
+   ],
+   "footer": "Compact and wide-slot racks: buckle on gear track. Aluminium racks: buckle adjustment.  * Code to be confirmed.",
+   "notes": "Codes marked * are proposed codes, to be confirmed. Aluminium temperature rating differs between sources - on request. S6601-ALS is read as aluminium slot rails, to be confirmed. Capacity of S6607 / S6608 (30 / 20 slots) follows the primary size table."
+  },
+  {
+   "type": "specs",
+   "title": "Materials & Specifications · S6601",
+   "rows": [
+    [
+     "Model",
+     "S6601 ESD PCB magazine rack"
+    ],
+    [
+     "Outer size (L x W x H)",
+     "355 x 320 x 563 mm"
+    ],
+    [
+     "PCB size",
+     "350 x (50–250) mm"
+    ],
+    [
+     "Slots / pitch",
+     "50 slots, 10 mm pitch"
+    ],
+    [
+     "Slot width / depth",
+     "On request"
+    ],
+    [
+     "Slot plates",
+     "Black ESD polypropylene (PP)"
+    ],
+    [
+     "Frame / base",
+     "Galvanised steel top and base plates, metal frame"
+    ],
+    [
+     "Adjustment",
+     "Buckle on gear track"
+    ],
+    [
+     "Temperature",
+     "80 °C (SE6601: 120 °C slot plates)"
+    ],
+    [
+     "Surface resistance",
+     "On request"
+    ],
+    [
+     "Load rating",
+     "On request"
+    ],
+    [
+     "Delivery form",
+     "Flat-packed parts, assembled on site"
+    ]
+   ],
+   "footer": "Other sizes: see Model Selection. Values marked 'on request' are confirmed with your order.",
+   "notes": "Slot width and depth, surface resistance, load rating, fire rating and net weight are not yet confirmed - give on request."
+  },
+  {
+   "type": "gallery",
+   "title": "Custom Versions · Made to Order",
+   "lead": "Also made to order: 630 x 530 x 570 mm (S6604A), 200 °C and 230 °C racks, double-column, 10-slot mini, belt-adjust, reinforced racks and a rolling base.",
+   "items": [
+    {
+     "image": "20-custom-aluminium-side-plates.jpg",
+     "head": "Aluminium sides",
+     "body": [
+      "Three sizes, 355 to 535",
+      "Buckle or screw adjust"
+     ]
+    },
+    {
+     "image": "22-custom-all-aluminium-rack.jpg",
+     "head": "All-aluminium rack",
+     "body": [
+      "355 x 320 x 563 mm",
+      "Other sizes on request"
+     ]
+    },
+    {
+     "image": "23-custom-aluminium-slot-pcb-closeup.jpg",
+     "head": "Aluminium slot rails",
+     "body": [
+      "Side-aligned base option",
+      "355 x 320 x 563 mm"
+     ]
+    },
+    {
+     "image": "24-custom-black-rack.jpg",
+     "head": "Black rack",
+     "body": [
+      "All-black, heat-resistant",
+      "Size on request"
+     ],
+     "fit": true
+    }
+   ],
+   "imgh": 2.5,
+   "notes": "Custom versions = models.py group E (status custom). Codes SM-MR-C-* are proposals to be confirmed and are not shown. Specifications of custom versions are confirmed per order."
+  },
+  {
+   "type": "process",
+   "title": "How to Set the Width and Load",
+   "lead": "Set the rack to your board once; the buckle holds the setting until the next product change.",
+   "steps": [
+    [
+     "Assemble",
+     "Flat-packed parts, assembly guide supplied"
+    ],
+    [
+     "Lift the buckle",
+     "Release the slot plate on the gear track"
+    ],
+    [
+     "Slide to width",
+     "Board sits in the slots with a little clearance"
+    ],
+    [
+     "Close the buckle",
+     "The slot plate is locked"
+    ],
+    [
+     "Load the boards",
+     "One board per slot, onto the loader"
+    ]
+   ],
+   "per_row": 5,
+   "images": [
+    [
+     "12-gear-track-width-adjust-detail.jpg",
+     "Gear-track buckle"
+    ],
+    [
+     "08-rack-front-view.jpg",
+     "Slot plate set to width"
+    ],
+    [
+     "11-rack-loaded-with-pcbs.jpg",
+     "Boards loaded"
+    ]
+   ],
+   "notes": "Width-setting steps from the approved copy pack (website description, FAQ). S6601A uses screw adjustment instead of the buckle."
+  },
+  {
+   "type": "pains",
+   "title": "Frequently Asked Questions",
+   "items": [
+    [
+     "Which size do I need?",
+     "Match board and loader: 355 rack takes 350 x (50–250) mm, up to 535 x (50–460) mm."
+    ],
+    [
+     "How many boards per rack?",
+     "50 on standard racks; 20 or 30 on compact racks; 25 on the wide-slot rack."
+    ],
+    [
+     "How is the width set?",
+     "Open the buckle, slide the slot plate, close the buckle. S6601A uses a screw."
+    ],
+    [
+     "What temperature?",
+     "80 °C standard, 120 °C SE models; aluminium rating on request; 200 / 230 °C made to order."
+    ],
+    [
+     "Is it ESD-safe?",
+     "Black static-dissipative PP slot plates; surface resistance on request."
+    ],
+    [
+     "Will it fit my loader?",
+     "Standard sizes are common loader magazine sizes. Send the loader model to confirm."
+    ]
+   ],
+   "notes": "From the copy pack FAQ, with unconfirmed values replaced by 'on request'.",
+   "lead": "Questions we hear most from EMS engineers and buyers. Send your board size and loader model for a matched recommendation."
+  },
+  {
+   "type": "summary",
+   "title": "Summary",
+   "lead": "Every board in its own slot: ESD magazine racks matched to the loaders, unloaders and conveyors around them.",
+   "items": [
+    [
+     "Protects boards",
+     "ESD PP slot plates, 50 slots, 10 mm pitch"
+    ],
+    [
+     "Follows your products",
+     "Tool-free buckle width adjustment"
+    ],
+    [
+     "Fits your line",
+     "Five footprints, 355 to 535 mm, 80 / 120 °C"
+    ],
+    [
+     "Made to order",
+     "Aluminium, black, 200 / 230 °C and larger racks"
+    ]
+   ],
+   "cta": "Send PCB size and loader model: info@smthelp.com · WhatsApp +86 136 0256 2576"
+  }
+ ]
+}
